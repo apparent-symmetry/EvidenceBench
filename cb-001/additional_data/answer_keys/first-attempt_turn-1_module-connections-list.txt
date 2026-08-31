@@ -1,0 +1,23 @@
+module = # of connections
+
+mscHack Master Clock x4 = 8
+Stoermelder 4Rounds #1 = 20
+Stoermelder 4Rounds #2 = 15
+Valley Plateau = 8
+MUS-X Delay = 5
+Valley Dexter = 22
+HetrickCV Phasor Generator = 14
+HetrickCV Phasor -> LFO = 5
+Cardinal Host MIDI = 3
+HetrickCV Chaotic Attractors = 9
+KOCMOC SVF = 4
+mscHack 16 Channel Mixer = 10
+Cardinal Host Audio = 2
+Sapphire Echo = 6
+VCV/Cardinal VCA = 4
+Befaco Hex Mix VCA = 5
+Befaco Mixer = 6
+MSM Rogue = 7
+Venom Benjolin Oscillator = 6
+HetrickCV Phasor -> Waveforms = 6
+Befaco Dual Atenuverter = 3

@@ -1,0 +1,92 @@
+[
+  {
+    "CableID": "C005",
+    "Color of connection cord": "Violet",
+    "Source module": "Master Clock x4",
+    "Source jack": "CLOCK x(1) Output 2",
+    "Destination module": "4Rounds #1",
+    "Destination jack": "",
+    "Signal type": "Trigger/Gate"
+  },
+  {
+    "CableID": "C019",
+    "Color of connection cord": "Amber",
+    "Source module": "Dexter",
+    "Source jack": "",
+    "Destination module": "4Rounds #1",
+    "Destination jack": "First Round Input 5",
+    "Signal type": "CV Generation"
+  },
+  {
+    "CableID": "C029.3",
+    "Color of connection cord": "Purple",
+    "Source module": "Phasor Generator",
+    "Source jack": "Jitter Output",
+    "Destination module": "4Rounds #2",
+    "Destination jack": "",
+    "Signal type": "Modulation CV"
+  },
+  {
+    "CableID": "C034",
+    "Color of connection cord": "Orange",
+    "Source module": "Plateau",
+    "Source jack": "R Out Output",
+    "Destination module": "mscHack 16 Channel Mixer",
+    "Destination jack": "",
+    "Signal type": "Audio"
+  },
+  {
+    "CableID": "C037.1",
+    "Color of connection cord": "Light Blue",
+    "Source module": "Phasor -> LFO",
+    "Source jack": "Tri Output #1",
+    "Destination module": "Dexter",
+    "Destination jack": "Chord Input",
+    "Signal type": "Modulation CV"
+  },
+  {
+    "CableID": "C038",
+    "Color of connection cord": "Cyan",
+    "Source module": "Benjolin Oscillator",
+    "Source jack": "TRI2 Output",
+    "Destination module": "Dexter",
+    "Destination jack": "Operator 4 Shape CV 2 Input",
+    "Signal type": "Modulation CV"
+  },
+  {
+    "CableID": "C055",
+    "Color of connection cord": "Emerald",
+    "Source module": "Sapphire Echo",
+    "Source jack": "SEND R Output",
+    "Destination module": "mscHack 16 Channel Mixer",
+    "Destination jack": "",
+    "Signal type": "Audio"
+  },
+  {
+    "CableID": "C056",
+    "Color of connection cord": "Yellow",
+    "Source module": "mscHack 16 Channel Mixer",
+    "Source jack": "L Output",
+    "Destination module": "Host Audio",
+    "Destination jack": "Left/M Input",
+    "Signal type": "Audio"
+  },
+  {
+    "CableID": "C057",
+    "Color of connection cord": "Yellow-Green",
+    "Source module": "mscHack 16 Channel Mixer",
+    "Source jack": "R Output",
+    "Destination module": "Host Audio",
+    "Destination jack": "Right Input",
+    "Signal type": "Audio"
+  },
+  {
+    "CableID": "C066",
+    "Color of connection cord": "Purple",
+    "Source module": "Phasor -> Waveforms",
+    "Source jack": "+/- 5V Square Output",
+    "Destination module": "Dual Atenuverter",
+    "Destination jack": "IN Input",
+    "Signal type": "Audio"
+  }
+]

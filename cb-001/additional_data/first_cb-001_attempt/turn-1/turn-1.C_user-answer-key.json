@@ -1,0 +1,107 @@
+[
+  {
+    "Module": "Master Clock x4",
+    "VerifiedConnections": 8,
+    "UnverifiedConnections": 0
+  },
+  {
+    "Module": "4Rounds #1",
+    "VerifiedConnections": 18,
+    "UnverifiedConnections": 0
+  },
+  {
+    "Module": "4Rounds #2",
+    "VerifiedConnections": 15,
+    "UnverifiedConnections": 0
+  },
+  {
+    "Module": "Plateau",
+    "VerifiedConnections": 8,
+    "UnverifiedConnections": 0
+  },
+  {
+    "Module": "MUS-X Delay",
+    "VerifiedConnections": 5,
+    "UnverifiedConnections": 0
+  },
+  {
+    "Module": "Dexter",
+    "VerifiedConnections": 18,
+    "UnverifiedConnections": 0
+  },
+  {
+    "Module": "Phasor Generator",
+    "VerifiedConnections": 10,
+    "UnverifiedConnections": 0
+  },
+  {
+    "Module": "Phasor -> LFO",
+    "VerifiedConnections": 4,
+    "UnverifiedConnections": 0
+  },
+  {
+    "Module": "Host MIDI",
+    "VerifiedConnections": 2,
+    "UnverifiedConnections": 0
+  },
+  {
+    "Module": "Chaotic Attractors",
+    "VerifiedConnections": 7,
+    "UnverifiedConnections": 0
+  },
+  {
+    "Module": "KOCMOC SVF",
+    "VerifiedConnections": 4,
+    "UnverifiedConnections": 0
+  },
+  {
+    "Module": "mscHack 16 Channel Mixer",
+    "VerifiedConnections": 10,
+    "UnverifiedConnections": 0
+  },
+  {
+    "Module": "Host Audio",
+    "VerifiedConnections": 2,
+    "UnverifiedConnections": 0
+  },
+  {
+    "Module": "Sapphire Echo",
+    "VerifiedConnections": 6,
+    "UnverifiedConnections": 0
+  },
+  {
+    "Module": "VCV VCA",
+    "VerifiedConnections": 3,
+    "UnverifiedConnections": 0
+  },
+  {
+    "Module": "HexMix VCA",
+    "VerifiedConnections": 4,
+    "UnverifiedConnections": 0
+  },
+  {
+    "Module": "Befaco Mixer",
+    "VerifiedConnections": 5,
+    "UnverifiedConnections": 0
+  },
+  {
+    "Module": "MSM Rogue",
+    "VerifiedConnections": 7,
+    "UnverifiedConnections": 0
+  },
+  {
+    "Module": "Benjolin Oscillator",
+    "VerifiedConnections": 6,
+    "UnverifiedConnections": 0
+  },
+  {
+    "Module": "Phasor -> Waveforms",
+    "VerifiedConnections": 5,
+    "UnverifiedConnections": 0
+  },
+  {
+    "Module": "Dual Atenuverter",
+    "VerifiedConnections": 3,
+    "UnverifiedConnections": 0
+  }
+]

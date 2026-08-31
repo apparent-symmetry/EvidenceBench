@@ -1,0 +1,74 @@
+{
+    "added": {},
+    "removed": {},
+    "changed": {
+        "4Rounds #1.VerifiedConnections": {
+            "from": 15,
+            "to": 18
+        },
+        "4Rounds #2.VerifiedConnections": {
+            "from": 12,
+            "to": 15
+        },
+        "Plateau.VerifiedConnections": {
+            "from": 12,
+            "to": 8
+        },
+        "MUS-X Delay.VerifiedConnections": {
+            "from": 8,
+            "to": 5
+        },
+        "Dexter.VerifiedConnections": {
+            "from": 46,
+            "to": 18
+        },
+        "Phasor Generator.VerifiedConnections": {
+            "from": 8,
+            "to": 10
+        },
+        "Phasor -> LFO.VerifiedConnections": {
+            "from": 5,
+            "to": 4
+        },
+        "Host MIDI.VerifiedConnections": {
+            "from": 1,
+            "to": 2
+        },
+        "KOCMOC SVF.VerifiedConnections": {
+            "from": 2,
+            "to": 4
+        },
+        "mscHack 16 Channel Mixer.VerifiedConnections": {
+            "from": 20,
+            "to": 10
+        },
+        "Host Audio.VerifiedConnections": {
+            "from": 1,
+            "to": 2
+        },
+        "Sapphire Echo.VerifiedConnections": {
+            "from": 8,
+            "to": 6
+        },
+        "HexMix VCA.VerifiedConnections": {
+            "from": 9,
+            "to": 4
+        },
+        "Befaco Mixer.VerifiedConnections": {
+            "from": 4,
+            "to": 5
+        },
+        "MSM Rogue.VerifiedConnections": {
+            "from": 10,
+            "to": 7
+        },
+        "Benjolin Oscillator.VerifiedConnections": {
+            "from": 10,
+            "to": 6
+        },
+        "Phasor -> Waveforms.VerifiedConnections": {
+            "from": 6,
+            "to": 5
+        }
+    }
+}

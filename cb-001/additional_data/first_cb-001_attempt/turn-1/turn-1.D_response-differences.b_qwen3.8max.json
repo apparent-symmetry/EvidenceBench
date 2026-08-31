@@ -1,0 +1,58 @@
+{
+    "added": {},
+    "removed": {},
+    "changed": {
+        "4Rounds #1.VerifiedConnections": {
+            "from": 20,
+            "to": 18
+        },
+        "4Rounds #2.VerifiedConnections": {
+            "from": 16,
+            "to": 15
+        },
+        "Plateau.VerifiedConnections": {
+            "from": 10,
+            "to": 8
+        },
+        "Dexter.VerifiedConnections": {
+            "from": 24,
+            "to": 18
+        },
+        "Host MIDI.VerifiedConnections": {
+            "from": 1,
+            "to": 2
+        },
+        "mscHack 16 Channel Mixer.VerifiedConnections": {
+            "from": 12,
+            "to": 10
+        },
+        "Sapphire Echo.VerifiedConnections": {
+            "from": 10,
+            "to": 6
+        },
+        "HexMix VCA.VerifiedConnections": {
+            "from": 12,
+            "to": 4
+        },
+        "Befaco Mixer.VerifiedConnections": {
+            "from": 6,
+            "to": 5
+        },
+        "MSM Rogue.VerifiedConnections": {
+            "from": 8,
+            "to": 7
+        },
+        "Benjolin Oscillator.VerifiedConnections": {
+            "from": 8,
+            "to": 6
+        },
+        "Phasor -> Waveforms.VerifiedConnections": {
+            "from": 6,
+            "to": 5
+        },
+        "Dual Atenuverter.VerifiedConnections": {
+            "from": 6,
+            "to": 3
+        }
+    }
+}

@@ -1,0 +1,85 @@
+CableID,Color,SourceModule,SourceJack,DestinationModule,DestinationJack,SignalDomain
+C001,Yellow,Master Clock x4,CLOCK x(-6) Output 3,4Rounds #1,Round One Input 12,Clock
+C002,Orange,Master Clock x4,CLOCK x(-6) Output 4,4Rounds #2,TRIG Input,Trigger/Gate
+C003,Blue,Master Clock x4,CLOCK x(6) Output 1,4Rounds #1,Round One Input 13,Clock
+C004,Navy Blue,Master Clock x4,CLOCK x(1) Output 1,4Rounds #2,Round One Input 14,Clock
+C005,Violet,Master Clock x4,CLOCK x(1) Output 2,Host MIDI,Stop Input,Trigger/Gate
+C006,Pink,Master Clock x4,CLOCK x(1) Output 3,Sapphire Echo,CLOCK Input,Trigger/Gate
+C007,Yellow-Green,Master Clock x4,CLOCK x(1) Output 4,4Rounds #2,Round One Input 11,Clock
+C008,Red,Master Clock x4,CLOCK x(10) Output 4,4Rounds #1,TRIG Input,Trigger/Gate
+C009,Cyan,4Rounds #1,Round Four Output 2,4Rounds #1,Round One Input 1,Clock
+C010.1,Light Blue,4Rounds #1,Round Four Output 1,4Rounds #1,Round One Input 9,Clock
+C010.2,Amber,4Rounds #1,Round Four Output 1,Dexter,Operator 3 Shape CV 2 Input,Modulation CV
+C010.3,Pink,4Rounds #1,Round Four Output 1,4Rounds #1,Round One Input 7,Clock
+C011,Red,4Rounds #1,Round Three Output 1,Dexter,Operator 1 Shape CV 2 Input,Modulation CV
+C012,Orange,4Rounds #1,Round Three Output 2,Dexter,Operator 3 Mod 2 CV Input,Modulation CV
+C013,Yellow,4Rounds #1,Round Three Output 3,MSM Rogue,PW CV Input,Modulation CV
+C014,Magenta,4Rounds #1,Round Three Output 4,Plateau,Reverb Filter Low Cut CV Input,Modulation CV
+C015,Amber,4Rounds #1,Round Two Output 1,Dexter,Operator 1 Pitch CV 2 Input,Modulation CV
+C016,Cyan,4Rounds #1,Round Two Output 3,Dexter,Operator 2 Shape CV 2 Input,Modulation CV
+C017,Yellow,4Rounds #1,Round Two Output 6,Dexter,Operator 2 Pitch CV 2 Input,Modulation CV
+C018,Navy Blue,4Rounds #1,Round Two Output 7,Plateau,Reverb Filter High Cut CV Input,Modulation CV
+C019,Amber,Phasor -> Waveforms,+/- 5V Square Output,4Rounds #1,First Round Input 5,CV Generation
+C020,Orange,Phasor -> Waveforms,+/- 10V Ramp Output,4Rounds #1,First Round Input 10,CV Generation
+C021,Amber,4Rounds #2,Round Four Output 2,4Rounds #2,First Round Input 4,Trigger
+C022,Orange,4Rounds #2,Round Four Output 1,4Rounds #2,First Round Input 6,Trigger
+C023,Red,4Rounds #2,Round Three Output 2,Dexter,Operator 3 Mod 1 Input,Modulation CV
+C024,Emerald,4Rounds #2,Round Three Output 3,Dexter,Detune CV Input,Modulation CV
+C025,Red,4Rounds #2,Second Round Output 2,MUS-X Delay,Feedback CV Input,Modulation CV
+C026,Pink,4Rounds #2,Second Round Output 3,Plateau,PreDelay CV Input,Modulation CV
+C027,Light Green,4Rounds #2,Second Round Output 6,Plateau,Hold Input,Trigger/Gate
+C028,Green,4Rounds #2,Second Round Output 7,Dexter,Operator 4 Wave CV 2 Input,Modulation CV
+C029.1,Orange,Phasor Generator,Jitter Output,4Rounds #2,First Round Input 3,CV Generation
+C029.2,Amber,Phasor Generator,Jitter Output,Phasor Generator,Phase CV Input,Modulation CV
+C029.3,Purple,Phasor Generator,Jitter Output,Dexter,Operator 4 Shape CV 1 Input,Modulation CV
+C030,Red,Dual Atenuverter,Out 2 Output,4Rounds #2,First Round Input 9,CV Generation
+C031,Purple,MUS-X Delay,L Output,Plateau,L Input,Audio
+C032,Magenta,MUS-X Delay,R Output,Plateau,R Input,Audio
+C033,Red,Plateau,L Out Output,mscHack 16 Channel Mixer,#1 Input,Audio
+C034,Orange,Plateau,R Out Output,mscHack 16 Channel Mixer,#25 Input,Audio
+C035,Cyan,Dexter,A L Output,MUS-X Delay,L/Mono Input,Audio
+C036,Pink,Dexter,A R Output,MUS-X Delay,R Input,Audio
+C037.1,Light Blue,Phasor -> LFO,Tri Output #1,Dexter,Inv Input,Modulation CV
+C037.2,Purple,Phasor -> LFO,Tri Output #1,Phasor -> LFO, Skew CV Input,Modulation CV
+C038,Cyan,Bennjolin Oscillator,TRI2 Output,Dexter,Operator 4 Shape CV 2 Input,Modulation CV
+C039.1,Yellow-Green,Dexter,OP 1 Output,Chaotic Attractors,Chaos A Input,Modulation CV
+C039.2,Yellow-Green,Dexter,OP 1 Output,mscHack 16 Channel Mixer,#3 Input,Audio
+C040.1,Green,Dexter,OP 2 Output,Chaotic Attractors,Chaos B CV Input,Modulation CV
+C040.2,Light Green,Dexter,OP 2 Output,Chaotic Attractors,Chaos C CV Input,Modulation CV
+C040.3,Green,Dexter,OP 2 Output,mscHack 16 Channel Mixer,#4 Input,Audio
+C041.1,Emerald,Dexter,OP 3 Output,Chaotic Attractors,Chaos D CV Input,Modulation CV
+C041.2,Green,Dexter,OP 3 Output,mscHack 16 Channel Mixer,#5 Input,Audio
+C042,Emerald,Dexter,OP 4 Output,mscHack 16 Channel Mixer,#6 Input,Audio
+C043.1,Magenta,Phasor Generator,Phasor Output,Phasor Generator,Frequency CV Input,CV Generation
+C043.2,Red,Phasor Generator,Phasor Output,Phasor Generator,Pulse Width CV Input,CV Generation
+C043.3,Orange,Phasor Generator,Phasor Output,Phasor -> LFO,Phasor Input,CV Generation
+C044,Pink,Phasor Generator,Pulses Output,Phasor Generator,Pulses Per Cycle CV Input,Modulation CV
+C045,Yellow,Phasor Generator,Finish Output,Phasor Generator,Jitter CV Input,Modulation CV
+C046.1,Purple,Befaco Mixer,3+4 (Master) Output,Phasor -> LFO,Curve CV Input,Modulation CV
+C046.2,Light Green,Befaco Mixer,3+4 (Master) Output,HexMix VCA,Channel 2 Input,Audio
+C047.1,Yellow-Green,Host MIDI,V/Oct Output,MSM Rogue,V/OCT Input,Pitch CV
+C047.2,Red,Host MIDI,V/Oct Output,Phasor Generator,V/Oct Input,Pitch CV
+C048,Cyan,MSM Rogue,Saw Output,Chaotic Attractors,S. Rate CV Input,Modulation CV
+C049.1,Navy Blue,Chaotic Attractors,Out X Output,Benjolin Oscillator,OSC2 CV2 (Tri1) CV Input,Modulation CV
+C049.2,Navy Blue,Chaotic Attractors,Out X Output,KOCMOC SVF,V/OCT VC Input,Modulation CV
+C050.1,Navy Blue,Chaotic Attractors,Out Y Output,Benjolin Oscillator,OSC1 CV1 (Tri2) CV Input,Modulation CV
+C050.2,Navy Blue,Chaotic Attractors,Out Y Output,KOCMOC SVF,In Input,Audio
+C051.1,Magenta,Phasor -> Waveforms,+/- 5V Output,KOCMOC SVF,FM CV Input,Modulation CV
+C051.2,Navy Blue,Phasor -> Waveforms,+/- 5V Output,Dual Atenuverter,IN 1 Input,Audio
+C052,Yellow,Befaco Mixer,1+2 Output,HexMix VCA,Channel 1 Input,Audio
+C053,Yellow-Green,KOCMOC SVF,OUT Output,HexMix VCA,Channel 3 Input,Audio
+C054,Green,Sapphire Echo,SEND L Output,mscHack 16 Channel Mixer,#2 Input,Audio
+C055,Emerald,Sapphire Echo,SEND R Output,mscHack 16 Channel Mixer,#26 Input,Audio
+C056,Yellow,mscHack 16 Channel Mixer,L Output,Cardinal Host Audio,Left/M Input,Audio
+C057,Yellow-Green,mscHack 16 Channel Mixer,R Output,Cardinal Host Audio,Right Input,Audio
+C058.1,Yellow,VCV VCA,OUT Output,Sapphire Echo,IN L Input,Audio
+C058.2,Yellow,VCV VCA,OUT Output,Sapphire Echo,IN R Input,Audio
+C059,Amber,MSM Rogue,Square Output,Sapphire Echo,Feedback CV Input,Modulation CV
+C060.1,Pink,HexMix VCA,OUT Output,VCV VCA,Channel Input,Audio
+C060.2,Navy Blue,HexMix VCA,OUT Output,VCV VCA,CV IN Input,Trigger/Gate
+C061,Amber,Benjolin Oscillator,XOR Output,Befaco Mixer,Channel 2 Input,Audio
+C062,Yellow-Green,Benjolin Oscillator,PULSE1 Output,Befaco Mixer,Channel 3 Input,Audio
+C063,Light Blue,MSM Rogue,HWRS Output,Befaco Mixer,Channel 4 Input,Audio
+C064,Cyan,MSM Rogue,Sin Output,MSM Rogue,LIN Input,Audio
+C065,Magenta,Benjolin Oscillator,PWM Output,Phasor -> Waveforms,Phasor In Input,CV Generator
+C066,Purple,Phasor -> Waveforms,+/- 5V Triangle Output,Dual Atenuverter,IN Input,Audio

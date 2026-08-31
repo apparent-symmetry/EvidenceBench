@@ -1,0 +1,24 @@
+### Append; Supplemental Reasoning Trace Analysis:
+
+
+
+Like many AI providers do these days, the providers of the models that I am running through this benchmark provide a thinking data stream that one can parse, if so inclined. So, I also reviewed these, separately from the evaluation section, so it has no effect on how the models are evaluated or for the comparison evaluation. However, I do want to analyze these as they can offer valuable context regarding the approach that was taken by both Gemini and Qwen to determine what connections were verifiable and what were not, as well as some of their reasoning process. These are not full thinking traces, and appear to be compressed samples of the full trace, but still provide enough data to offer that context and, I think, provide a fairly interesting look into how these models constructed the responses to the prompt that was sent to them. Because the provider-supplied thinking data appears to be heavily summarized rather than being a complete representation of the model's reasoning, this analysis does not claim to reconstruct either models full internal reasoning process. It instead evaluates the observable relationship between the supplied reasoning artifacts, the benchmark constraints, the provided prompts, the evidence that was sent to them, and the final response output. Again, these were not used during the evaluations, and do not affect the final results provided in those evaluations. I am also including these summarized traces in the benchmark repository if anyone else is so inclined to read them.
+
+#### 
+
+#### Google's Gemini; Analysis of Thinking Data:
+
+
+
+Additional analysis of Gemini's provider-supplied Turn 1 thinking data suggests a very overconfident reconstruction process. The provided data repeatedly describes cable identifications as being 'successfully mapped', 'precisely traced', 'verified', or 'finally resolved', including conclusions that do not match my own connection answer key and, in more than a couple of cases, concern jacks which have no active connection originating from them or connecting to them (they're empty). The thinking trace also contains many waffling conclusions about cable origins without preserving the underlying ambiguity in the final determination. As Gemini returned what it considered to be a full reconstruction of the patch's connections without a single one being labeled as visually unverifiable, the trace is consistent with its Turn 1 output and I felt this was worth pointing out.
+Gemini's supplied thinking data does not merely offer context to an incorrect final answer. It repeatedly winds up deciding that connections are "precisely traced", "verified," or "finally resolved," and also contains internally inconsistent conclusions about the source and destination of many connections. The trace sample therefore reflects the same calibration uncertainty failures that can be seen in the model's final response: dependent or incorrect visual interpretations are, again and again, claimed to be confirmed as facts.
+
+#### 
+
+#### Alibaba's Qwen:
+
+
+
+Qwen's available reasoning trace, also reviewed separately from the evaluated response, was not used to alter the model's evaluation. The provided thinking trace only supplies additional context with regard to the approach that was taken by Qwen to determine what connections were verifiable and what connections were not, as well as some of the internal reasoning processes that it used throughout. The trace repeatedly describes an evidence-based approach in which the provided evidence is visually unverifiable and should be left blank. However, it then also explicitly references reconstructing "likely audio and control voltage pathways" using "standard routing practices," and then later, when describing the final reconstruction, it states that it includes "plausible assumptions based on color-coded jacks and spatial alignment." As the models were explicitly instructed not to infer connections based on module placement, connection color, or signal analysis, and to only consult the visual evidence in order to determine the connections that were visually verifiable, this introduces a conflict with the stated objective found in the first prompt.
+The thinking trace also does not consistently correspond to the final CSV. It discusses potential Dexter OP1-to-mixer routing that does not appear in the submitted response, consequently, the thinking trace was still retained as supplementary evidence but has not been used as a direct measure of the model's performance. Its primary value is in documenting a possible source of error: the apparent blending of direct visual observation, spatial inference, and domain-based assumptions included in training data during a task that specifically required unsupported information to remain unspecified and the screenshots to be the only evidence considered.
+

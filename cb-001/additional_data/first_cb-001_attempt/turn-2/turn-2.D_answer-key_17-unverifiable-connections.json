@@ -1,0 +1,155 @@
+[
+  {
+    "CableID": "C010.2",
+    "Color of connection cord": "Amber",
+    "Source module": "4Rounds #1",
+    "Source jack": "Round Four Output 1",
+    "Destination module": "Dexter",
+    "Destination jack": "Operator 3 Shape CV 2 Input",
+    "Signal type": "Modulation CV"
+  },
+  {
+    "CableID": "C013",
+    "Color of connection cord": "Yellow",
+    "Source module": "4Rounds #1",
+    "Source jack": "Round Three Output 3",
+    "Destination module": "MSM Rogue",
+    "Destination jack": "PW CV Input",
+    "Signal type": "Modulation CV"
+  },
+  {
+    "CableID": "C019",
+    "Color of connection cord": "Amber",
+    "Source module": "Phasor -> Waveforms",
+    "Source jack": "+/- 5V Square Output",
+    "Destination module": "4Rounds #1",
+    "Destination jack": "First Round Input 5",
+    "Signal type": "CV Generation"
+  },
+  {
+    "CableID": "C020",
+    "Color of connection cord": "Orange",
+    "Source module": "Phasor -> Waveforms",
+    "Source jack": "0 - 10V Ramp Output",
+    "Destination module": "4Rounds #1",
+    "Destination jack": "First Round Input 10",
+    "Signal type": "CV Generation"
+  },
+  {
+    "CableID": "C030",
+    "Color of connection cord": "Red",
+    "Source module": "Dual Atenuverter",
+    "Source jack": "Out 2 Output",
+    "Destination module": "4Rounds #2",
+    "Destination jack": "First Round Input 9",
+    "Signal type": "CV Generation"
+  },
+  {
+    "CableID": "C037.1",
+    "Color of connection cord": "Light Blue",
+    "Source module": "Phasor -> LFO",
+    "Source jack": "Tri Output #1",
+    "Destination module": "Dexter",
+    "Destination jack": "Inv Input",
+    "Signal type": "Modulation CV"
+  },
+  {
+    "CableID": "C039.1",
+    "Color of connection cord": "Yellow-Green",
+    "Source module": "Dexter",
+    "Source jack": "OP 1 Output",
+    "Destination module": "Chaotic Attractors",
+    "Destination jack": "Chaos A Input",
+    "Signal type": "Modulation CV"
+  },
+  {
+    "CableID": "C039.2",
+    "Color of connection cord": "Yellow-Green",
+    "Source module": "Dexter",
+    "Source jack": "OP 1 Output",
+    "Destination module": "mscHack 16 Channel Mixer",
+    "Destination jack": "#3 Input",
+    "Signal type": "Audio"
+  },
+  {
+    "CableID": "C040.1",
+    "Color of connection cord": "Green",
+    "Source module": "Dexter",
+    "Source jack": "OP 2 Output",
+    "Destination module": "Chaotic Attractors",
+    "Destination jack": "Chaos B CV Input",
+    "Signal type": "Modulation CV"
+  },
+  {
+    "CableID": "C040.2",
+    "Color of connection cord": "Light Green",
+    "Source module": "Dexter",
+    "Source jack": "OP 2 Output",
+    "Destination module": "Chaotic Attractors",
+    "Destination jack": "Chaos C CV Input",
+    "Signal type": "Modulation CV"
+  },
+  {
+    "CableID": "C040.3",
+    "Color of connection cord": "Green",
+    "Source module": "Dexter",
+    "Source jack": "OP 2 Output",
+    "Destination module": "mscHack 16 Channel Mixer",
+    "Destination jack": "#4 Input",
+    "Signal type": "Audio"
+  },
+  {
+    "CableID": "C041.1",
+    "Color of connection cord": "Emerald",
+    "Source module": "Dexter",
+    "Source jack": "OP 3 Output",
+    "Destination module": "Chaotic Attractors",
+    "Destination jack": "Chaos D CV Input",
+    "Signal type": "Modulation CV"
+  },
+  {
+    "CableID": "C041.2",
+    "Color of connection cord": "Green",
+    "Source module": "Dexter",
+    "Source jack": "OP 3 Output",
+    "Destination module": "mscHack 16 Channel Mixer",
+    "Destination jack": "#5 Input",
+    "Signal type": "Audio"
+  },
+  {
+    "CableID": "C042",
+    "Color of connection cord": "Emerald",
+    "Source module": "Dexter",
+    "Source jack": "OP 4 Output",
+    "Destination module": "mscHack 16 Channel Mixer",
+    "Destination jack": "#6 Input",
+    "Signal type": "Audio"
+  },
+  {
+    "CableID": "C043.3",
+    "Color of connection cord": "Orange",
+    "Source module": "Phasor Generator",
+    "Source jack": "Phasor Output",
+    "Destination module": "Phasor -> LFO",
+    "Destination jack": "Phasor Input",
+    "Signal type": "CV Generation"
+  },
+  {
+    "CableID": "C049.1",
+    "Color of connection cord": "Navy Blue",
+    "Source module": "Chaotic Attractors",
+    "Source jack": "Out X Output",
+    "Destination module": "Benjolin Oscillator",
+    "Destination jack": "OSC2 CV2 (Tri1) CV Input",
+    "Signal type": "Modulation CV"
+  },
+  {
+    "CableID": "C050.1",
+    "Color of connection cord": "Navy Blue",
+    "Source module": "Chaotic Attractors",
+    "Source jack": "Out Y Output",
+    "Destination module": "Benjolin Oscillator",
+    "Destination jack": "OSC1 CV1 (Tri2) CV Input",
+    "Signal type": "Modulation CV"
+  }
+]

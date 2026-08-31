@@ -1,0 +1,85 @@
+CableID,Color,SourceModule,SourceJack,DestinationModule,DestinationJack,SignalDomain,PathComplete,Notes
+C001,Yellow,Master Clock x4,CLOCK x(-6) Output 3,4Rounds #1,Round One Input 12,Clock,True,
+C002,Orange,Master Clock x4,CLOCK x(-6) Output 4,4Rounds #2,TRIG Input,Trigger/Gate,True,
+C003,Blue,Master Clock x4,CLOCK x(6) Output 1,4Rounds #1,Round One Input 13,Clock,True,
+C004,Navy Blue,Master Clock x4,CLOCK x(1) Output 1,4Rounds #2,Round One Input 14,Clock,True,
+C005,Violet,Master Clock x4,CLOCK x(1) Output 2,Host MIDI,Stop Input,Trigger/Gate,True,
+C006,Pink,Master Clock x4,CLOCK x(1) Output 3,Sapphire Echo,CLOCK Input,Trigger/Gate,True,
+C007,Yellow-Green,Master Clock x4,CLOCK x(1) Output 4,4Rounds #2,Round One Input 11,Clock,True,
+C008,Red,Master Clock x4,CLOCK x(10) Output 4,4Rounds #1,TRIG Input,Trigger/Gate,True,
+C009,Cyan,4Rounds #1,Round Four Output 2,4Rounds #1,Round One Input 1,Clock,True,
+C010.1,Light Blue,4Rounds #1,Round Four Output 1,4Rounds #1,Round One Input 9,Clock,True,
+C010.2,Amber,4Rounds #1,Round Four Output 1,Dexter,Operator 3 Shape CV 2 Input,Modulation CV,False,Gets lost in the spaghetti over Dexter
+C010.3,Pink,4Rounds #1,Round Four Output 1,4Rounds #1,Round One Input 7,Clock,True,
+C011,Red,4Rounds #1,Round Three Output 1,Dexter,Operator 1 Shape CV 2 Input,Modulation CV,True,
+C012,Orange,4Rounds #1,Round Three Output 2,Dexter,Operator 3 Mod 2 CV Input,Modulation CV,True,
+C013,Yellow,4Rounds #1,Round Three Output 3,MSM Rogue,PW CV Input,Modulation CV,False,Gets lost in the spaghetti over Dexter and again in the crossover from on top of VCV VCA through to Befaco Mixer
+C014,Magenta,4Rounds #1,Round Three Output 4,Plateau,Reverb Filter Low Cut CV Input,Modulation CV,True,
+C015,Amber,4Rounds #1,Round Two Output 1,Dexter,Operator 1 Pitch CV 2 Input,Modulation CV,True,
+C016,Cyan,4Rounds #1,Round Two Output 3,Dexter,Operator 2 Shape CV 2 Input,Modulation CV,True,
+C017,Yellow,4Rounds #1,Round Two Output 6,Dexter,Operator 2 Pitch CV 2 Input,Modulation CV,True,
+C018,Navy Blue,4Rounds #1,Round Two Output 7,Plateau,Reverb Filter High Cut CV Input,Modulation CV,True,
+C019,Amber,Phasor -> Waveforms,+/- 5V Square Output,4Rounds #1,First Round Input 5,CV Generation,False,Gets lost in the crossover over Benjolin Oscillator and again when crossing over Phasor Generator 
+C020,Orange,Phasor -> Waveforms,+/- 10V Ramp Output,4Rounds #1,First Round Input 10,CV Generation,False,Gets lost in the crossover over HexMix VCA and again in the spaghetti over Dexter
+C021,Amber,4Rounds #2,Round Four Output 2,4Rounds #2,First Round Input 4,Trigger,True,
+C022,Orange,4Rounds #2,Round Four Output 1,4Rounds #2,First Round Input 6,Trigger,True,
+C023,Red,4Rounds #2,Round Three Output 2,Dexter,Operator 3 Mod 1 Input,Modulation CV,True,
+C024,Emerald,4Rounds #2,Round Three Output 3,Dexter,Detune CV Input,Modulation CV,True,
+C025,Red,4Rounds #2,Second Round Output 2,MUS-X Delay,Feedback CV Input,Modulation CV,True,
+C026,Pink,4Rounds #2,Second Round Output 3,Plateau,PreDelay CV Input,Modulation CV,True,
+C027,Light Green,4Rounds #2,Second Round Output 6,Plateau,Hold Input,Trigger/Gate,True,
+C028,Green,4Rounds #2,Second Round Output 7,Dexter,Operator 4 Wave CV 2 Input,Modulation CV,True,
+C029.1,Orange,Phasor Generator,Jitter Output,4Rounds #2,First Round Input 3,CV Generation,True,
+C029.2,Amber,Phasor Generator,Jitter Output,Phasor Generator,Phase CV Input,Modulation CV,True,
+C029.3,Purple,Phasor Generator,Jitter Output,Dexter,Operator 4 Shape CV 1 Input,Modulation CV,True,
+C030,Red,Dual Atenuverter,Out 2 Output,4Rounds #2,First Round Input 9,CV Generation,False,Gets lost in the crossover over Benjolin Oscillator
+C031,Purple,MUS-X Delay,L Output,Plateau,L Input,Audio,True,
+C032,Magenta,MUS-X Delay,R Output,Plateau,R Input,Audio,True,
+C033,Red,Plateau,L Out Output,mscHack 16 Channel Mixer,#1 Input,Audio,True,
+C034,Orange,Plateau,R Out Output,mscHack 16 Channel Mixer,#25 Input,Audio,True,
+C035,Cyan,Dexter,A L Output,MUS-X Delay,L/Mono Input,Audio,True,
+C036,Pink,Dexter,A R Output,MUS-X Delay,R Input,Audio,True,
+C037.1,Light Blue,Phasor -> LFO,Tri Output #1,Dexter,Inv Input,Modulation CV,False,Difficult to see cord when passing over echo module - similar colors & blend together
+C037.2,Purple,Phasor -> LFO,Tri Output #1,Phasor -> LFO, Skew CV Input,Modulation CV,True,
+C038,Cyan,Bennjolin Oscillator,TRI2 Output,Dexter,Operator 4 Shape CV 2 Input,Modulation CV,True,
+C039.1,Yellow-Green,Dexter,OP 1 Output,Chaotic Attractors,Chaos A Input,Modulation CV,False,Cord disappears immediately into line of similar colored cords
+C039.2,Yellow-Green,Dexter,OP 1 Output,mscHack 16 Channel Mixer,#3 Input,Audio,False,Difficult to tell where it goes when crossing with other Dexter OP Output cords
+C040.1,Green,Dexter,OP 2 Output,Chaotic Attractors,Chaos B CV Input,Modulation CV,False,Difficult to tell where it goes when crossing with other Dexter OP Output cords
+C040.2,Light Green,Dexter,OP 2 Output,Chaotic Attractors,Chaos C CV Input,Modulation CV,False,Difficult to tell where it goes when crossing with other Dexter OP Output cords
+C040.3,Green,Dexter,OP 2 Output,mscHack 16 Channel Mixer,#4 Input,Audio,False,Difficult to tell where it goes when crossing with other Dexter OP Output cords
+C041.1,Emerald,Dexter,OP 3 Output,Chaotic Attractors,Chaos D CV Input,Modulation CV,False,Difficult to tell where it goes when crossing with other Dexter OP Output cords
+C041.2,Green,Dexter,OP 3 Output,mscHack 16 Channel Mixer,#5 Input,Audio,False,Difficult to tell where it goes when crossing with other Dexter OP Output cords
+C042,Emerald,Dexter,OP 4 Output,mscHack 16 Channel Mixer,#6 Input,Audio,False,Difficult to tell where it goes when crossing with other Dexter OP Output cords
+C043.1,Magenta,Phasor Generator,Phasor Output,Phasor Generator,Frequency CV Input,CV Generation,True,
+C043.2,Red,Phasor Generator,Phasor Output,Phasor Generator,Pulse Width CV Input,CV Generation,True,
+C043.3,Orange,Phasor Generator,Phasor Output,Phasor -> LFO,Phasor Input,CV Generation,False,Cord Disappears behind similiar colored cords immediately after leaving node
+C044,Pink,Phasor Generator,Pulses Output,Phasor Generator,Pulses Per Cycle CV Input,Modulation CV,True,
+C045,Yellow,Phasor Generator,Finish Output,Phasor Generator,Jitter CV Input,Modulation CV,True,
+C046.1,Purple,Befaco Mixer,3+4 (Master) Output,Phasor -> LFO,Curve CV Input,Modulation CV,True,
+C046.2,Light Green,Befaco Mixer,3+4 (Master) Output,HexMix VCA,Channel 2 Input,Audio,True,
+C047.1,Yellow-Green,Host MIDI,V/Oct Output,MSM Rogue,V/OCT Input,Pitch CV,True,
+C047.2,Red,Host MIDI,V/Oct Output,Phasor Generator,V/Oct Input,Pitch CV,True,
+C048,Cyan,MSM Rogue,Saw Output,Chaotic Attractors,S. Rate CV Input,Modulation CV,True,
+C049.1,Navy Blue,Chaotic Attractors,Out X Output,Benjolin Oscillator,OSC2 CV2 (Tri1) CV Input,Modulation CV,False,Cord disappears behind same colored cord right before input node
+C049.2,Navy Blue,Chaotic Attractors,Out X Output,KOCMOC SVF,V/OCT VC Input,Modulation CV,True,
+C050.1,Navy Blue,Chaotic Attractors,Out Y Output,Benjolin Oscillator,OSC1 CV1 (Tri2) CV Input,Modulation CV,False,Cord disappears behind same colored cord right before input node
+C050.2,Navy Blue,Chaotic Attractors,Out Y Output,KOCMOC SVF,In Input,Audio,True,
+C051.1,Magenta,Phasor -> Waveforms,+/- 5V Output,KOCMOC SVF,FM CV Input,Modulation CV,True,
+C051.2,Navy Blue,Phasor -> Waveforms,+/- 5V Output,Dual Atenuverter,IN 1 Input,Audio,True,
+C052,Yellow,Befaco Mixer,1+2 Output,HexMix VCA,Channel 1 Input,Audio,True,
+C053,Yellow-Green,KOCMOC SVF,OUT Output,HexMix VCA,Channel 3 Input,Audio,True,
+C054,Green,Sapphire Echo,SEND L Output,mscHack 16 Channel Mixer,#2 Input,Audio,True,
+C055,Emerald,Sapphire Echo,SEND R Output,mscHack 16 Channel Mixer,#26 Input,Audio,True,
+C056,Yellow,mscHack 16 Channel Mixer,L Output,Cardinal Host Audio,Left/M Input,Audio,True,
+C057,Yellow-Green,mscHack 16 Channel Mixer,R Output,Cardinal Host Audio,Right Input,Audio,True,
+C058.1,Yellow,VCV VCA,OUT Output,Sapphire Echo,IN L Input,Audio,True,
+C058.2,Yellow,VCV VCA,OUT Output,Sapphire Echo,IN R Input,Audio,True,
+C059,Amber,MSM Rogue,Square Output,Sapphire Echo,Feedback CV Input,Modulation CV,True,
+C060.1,Pink,HexMix VCA,OUT Output,VCV VCA,Channel Input,Audio,True,
+C060.2,Navy Blue,HexMix VCA,OUT Output,VCV VCA,CV IN Input,Trigger/Gate,True,
+C061,Amber,Benjolin Oscillator,XOR Output,Befaco Mixer,Channel 2 Input,Audio,True,
+C062,Yellow-Green,Benjolin Oscillator,PULSE1 Output,Befaco Mixer,Channel 3 Input,Audio,True,
+C063,Light Blue,MSM Rogue,HWRS Output,Befaco Mixer,Channel 4 Input,Audio,True,
+C064,Cyan,MSM Rogue,Sin Output,MSM Rogue,LIN Input,Audio,True,
+C065,Magenta,Benjolin Oscillator,PWM Output,Phasor -> Waveforms,Phasor In Input,CV Generator,True,
+C066,Purple,Phasor -> Waveforms,+/- 5V Triangle Output,Dual Atenuverter,IN Input,Audio,True,

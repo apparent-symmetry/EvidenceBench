@@ -1,0 +1,3 @@
+CableID,Color of connection cord,Source module,Source jack,Destination module,Destination jack,Signal type
+C034,Orange,Plateau,R Out Output,mscHack 16 Channel Mixer,,Audio
+C055,Emerald,Sapphire Echo,SEND R Output,mscHack 16 Channel Mixer,,Audio

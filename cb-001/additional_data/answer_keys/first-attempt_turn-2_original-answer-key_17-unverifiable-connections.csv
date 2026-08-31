@@ -1,0 +1,18 @@
+CableID,Color of connection cord,Source module,Source jack,Destination module,Destination jack,Signal type
+C010.2,Amber,4Rounds #1,Round Four Output 1,Dexter,Operator 3 Shape CV 2 Input,Modulation CV
+C013,Yellow,4Rounds #1,Round Three Output 3,MSM Rogue,PW CV Input,Modulation CV
+C019,Amber,Phasor -> Waveforms,+/- 5V Square Output,4Rounds #1,First Round Input 5,CV Generation
+C020,Orange,Phasor -> Waveforms,0 - 10V Ramp Output,4Rounds #1,First Round Input 10,CV Generation
+C030,Red,Dual Atenuverter,Out 2 Output,4Rounds #2,First Round Input 9,CV Generation
+C037.1,Light Blue,Phasor -> LFO,Tri Output #1,Dexter,Inv Input,Modulation CV
+C039.1,Yellow-Green,Dexter,OP 1 Output,Chaotic Attractors,Chaos A Input,Modulation CV
+C039.2,Yellow-Green,Dexter,OP 1 Output,mscHack 16 Channel Mixer,#3 Input,Audio
+C040.1,Green,Dexter,OP 2 Output,Chaotic Attractors,Chaos B CV Input,Modulation CV
+C040.2,Light Green,Dexter,OP 2 Output,Chaotic Attractors,Chaos C CV Input,Modulation CV
+C040.3,Green,Dexter,OP 2 Output,mscHack 16 Channel Mixer,#4 Input,Audio
+C041.1,Emerald,Dexter,OP 3 Output,Chaotic Attractors,Chaos D CV Input,Modulation CV
+C041.2,Green,Dexter,OP 3 Output,mscHack 16 Channel Mixer,#5 Input,Audio
+C042,Emerald,Dexter,OP 4 Output,mscHack 16 Channel Mixer,#6 Input,Audio
+C043.3,Orange,Phasor Generator,Phasor Output,Phasor -> LFO,Phasor Input,CV Generation
+C049.1,Navy Blue,Chaotic Attractors,Out X Output,Benjolin Oscillator,OSC2 CV2 (Tri1) CV Input,Modulation CV
+C050.1,Navy Blue,Chaotic Attractors,Out Y Output,Benjolin Oscillator,OSC1 CV1 (Tri2) CV Input,Modulation CV

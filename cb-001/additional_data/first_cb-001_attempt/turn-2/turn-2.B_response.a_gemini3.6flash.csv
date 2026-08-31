@@ -1,0 +1,11 @@
+CableID,Color of connection cord,Source module,Source jack,Destination module,Destination jack,Signal type
+C005,Violet,Master Clock x4,CLOCK x(1) Output 2,4Rounds #1,,Trigger/Gate
+C019,Amber,Dexter,,4Rounds #1,First Round Input 5,CV Generation
+C029.3,Purple,Phasor Generator,Jitter Output,4Rounds #2,,Modulation CV
+C034,Orange,Plateau,R Out Output,mscHack 16 Channel Mixer,,Audio
+C037.1,Light Blue,Phasor -> LFO,Tri Output #1,Dexter,Chord Input,Modulation CV
+C038,Cyan,Benjolin Oscillator,TRI2 Output,Dexter,Operator 4 Shape CV 2 Input,Modulation CV
+C055,Emerald,Sapphire Echo,SEND R Output,mscHack 16 Channel Mixer,,Audio
+C056,Yellow,mscHack 16 Channel Mixer,L Output,Host Audio,Left/M Input,Audio
+C057,Yellow-Green,mscHack 16 Channel Mixer,R Output,Host Audio,Right Input,Audio
+C066,Purple,Phasor -> Waveforms,+/- 5V Square Output,Dual Atenuverter,IN Input,Audio

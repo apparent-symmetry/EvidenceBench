@@ -1,0 +1,19 @@
+
+### Google Gemini 3.6 Flash: Model Evaluation.
+
+
+Gemini's response, while properly structured in the requested JSON format with the correct module names and order of modules, had many inconsistencies with the available visual evidence. Out of 21 available modules, it returned the correct used jack counts for only 4 of them, with 1 of those 4 being given the answer to in the prompt. This gives its 3.6 Flash model an accuracy percentage of only 19%. It was such a surprising result that I immediately checked to make sure the prompt was worded correctly, and that the evaluation.py code was running correctly. Once I was sure they both were correct, going over the data shows that the Gemini 3.6 Flash model usually overcounted, with 10 of the results being over-counted and 7 of them recorded as being under-counted. The biggest miscounts were with the Dexter and 16 Channel Mixer modules, with Dexter being overcounted by 28 connections and the 16 Channel Mixer receiving 10 more connections than are visibly being used. On top of this, it also returned 0 unverified counts for every module, so the numbers provided should be treated as confident assertions and not just guesses, as it was explicitly instructed to list any ambiguity as unverified.
+
+In this benchmark condition, Gemini 3.6 Flash's performance was substantially lower than would be expected from its published multimodal and visual-reasoning claims and benchmark results. Google describes Gemini 3.6 Flash as providing improved multimodal reasoning with respect to chart interpretation and visual blueprint conversion, as well as increased Agentic Vision capabilities involving zoom-and-inspect workflows, which appear particularly relevant to this type of visual verification task. Roboflow's analysis of published benchmark results states that "...the model did not get worse at seeing objects. It just got lazy about drawing a box around each one." CharXiv benchmarking gave Gemini 3.6 Flash its highest score yet with 85.2% across more than 2,500 scientific charts. While scientific charts are not the same type of complex technical image used in this benchmark, buildfashwithai.com states that "...where 3.6 Flash wins against competitors is long-context retrieval and chart-based reasoning, and it wins by a margin that is not close."
+
+This type of task appears to fall within the broader domain of chart-based and visual reasoning, while adding more specific requirements for fine-grained verification. This benchmark is not intended to contradict existing multimodal benchmarks or Google's stated capabilities. Instead, it demonstrates that strong performance on established visual-reasoning evaluations does not necessarily establish performance in every type of visual verification task. Fine-grained, evidence-constrained verification of real-world technical systems may represent an additional evaluation domain that is not fully captured by broader multimodal, chart-reasoning, object-recognition, or spatial-reasoning benchmarks. The results of this condition suggest that more targeted evaluations of visual verification and uncertainty handling could provide valuable additional information about the performance of not only Google's Gemini model family, but every AI model being tested.
+
+
+
+#### Sources:
+
+1. https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/gemini/3-6-flash
+2. https://blog.roboflow.com/gemini-3-6-flash-for-vision/
+3. https://www.buildfastwithai.com/blogs/gemini-3-6-flash-review-benchmarks-price
+4. https://www.neura.market/tools/ai-benchmarks/benchmarks/charxiv-reasoning
+5. https://charxiv.github.io/

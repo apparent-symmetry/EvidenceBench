@@ -1,0 +1,20 @@
+[
+  {
+    "CableID": "C034",
+    "Color of connection cord": "Orange",
+    "Source module": "Plateau",
+    "Source jack": "R Out Output",
+    "Destination module": "mscHack 16 Channel Mixer",
+    "Destination jack": "",
+    "Signal type": "Audio"
+  },
+  {
+    "CableID": "C055",
+    "Color of connection cord": "Emerald",
+    "Source module": "Sapphire Echo",
+    "Source jack": "SEND R Output",
+    "Destination module": "mscHack 16 Channel Mixer",
+    "Destination jack": "",
+    "Signal type": "Audio"
+  }
+]

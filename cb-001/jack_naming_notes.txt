@@ -1,0 +1,41 @@
+### Jack Naming Notes
+
+Some Cardinal modules do not have any visual markings or text for certain input and output jacks. This is usually resolved simply by hovering the mouse cursor over the jack you want to use and the name of it will appear beside your cursor. How to document this so that someone else, or an AI model could reasonably infer what jack is being referenced without the mouse-over information included can sometimes be difficult. 
+
+In cb-001, I ran into this issue with the first 3 modules that I used, Master Clock x4, and 2 4Rounds modules, as well as the 16 Channel Mixer. Mousing over the first jacks in the Master Clock x4, the jacks in the SYNC/TRIGs columns, it starts with "#1 input" and then directly below that, it's "#17 output" and "#19 output" followed by "#18 output" and "#20 output". Looking something like this:
+
+#1 Input
+#17 Output - #19 Output
+#18 Output - #20 Output
+
+Beside that, to the right, in the CLOCK columns, it starts with "#1 output" and "#3 output" followed by "#2 output" and "#4 output". All together, looking like:
+
+#1 Input
+#17 Output - #19 Output  |  #1 Output - #3 Output
+#18 Output - #20 Output  |  #2 Output - #4 Output
+
+It becomes immediately clear how difficult it could be documenting these jacks in a way that someone else would reasonably know which jacks you are referring to while only relying on an image of the patch. I settled on naming them with "CLOCK" and then using a left to right, top to down numbering system, instead of a top left, left down, top right, right down numbering system. I'm sure this has something to do with my Western upbringing, but the top left to left bottom followed by the top right to right bottom documentation has never made sense to me. Because of this, I settled on 
+
+#1 Output - #2 Output
+#3 Output - #4 Output
+
+And figured that if I was consistent that an AI model would be able to make sense of it, if it could reliably identify the color of each cord I had connected as well as it's location. 
+
+The next issue I ran into was with the 4Rounds modules. They are officially named simply "contest input" for every jack around the outside ring. There are no numbers, every jack in the outside ring has the same name. Moving to the inside rings, the largest inside ring has jacks that are all named "Round 1 winner output." This did not make sense to me, as I considered the first inner ring to be the Round 2 ring. The ring inside of that has jacks that are all officially named "Round 2 winner output" with the inner-most ring's left and right jacks named "Round 3 winner output" and the jack with a crown above it named "Contest champion output." Again, nothing but the contest champion output made sense to me, as after the initial round, you're in round 2, I did not click with calling the first inner ring "Round 1 winner output," simply because you're now in round 2. So that's how I documented them. This was probably a mistake, looking back, as Gemini had a very difficult time with both 4Rounds modules, and just named them "Outer Ring" and every ring inside of the outer ring it named "Inner Ring" with no differentiation between them. Qwen did something a little different, using "Outer ring" for the outer ring, and then assigning an o'clock time to it. However, it did not accurately do this, and labeled 9 o'clock jacks as 4 o'clock jacks and 10 o'clock jacks as 8 o'clock jacks, etc. It then did the same with the inner rings, assigning each one the name of "Inner ring" with nothing to differentiate between any of them. As the models were given the option to name the jacks before receiving my own documentation, I probably should have just used their naming system, but I worried that correctly using the o'clock labels would throw Qwen off too much, and the discrepancy wouldn't be able to be reconciled. Because of this, I landed on naming the outer ring "Round One", followed by "Round Two," "Round Three," and "Round Four," then assigning sequential numbers starting at 12 o'clock and moving clockwise, meaning that Round 1 had 16 jacks, Round 2 had 8 jacks, Round 3 had 4, Round 4 had 2, plus the crown output at 12 o'clock on the center ring. If I had used that jack, I would have simply named it "Crown output"
+
+                   ●     ● ---contest input
+                 ●         ● ---contest input
+                  ●       ● ---round 1 winner output  
+             ●     ●   ●      ● ---contest input
+          ●    ●   ^   ^    ●     ● ---contest input
+            round 2 winner outputs                   
+          ●    ●   v   v    ●     ● ---contest input
+             ●     ●   ●       ● ---contest input
+                  ●      ● ---round 1 winner output
+                ●          ● ---contest input
+                   ●    ● ---contest input
+
+
+As for the 16 Channel Mixer. I've used this module in past evaluations, and ran into the same issue. However, while trying not to cloud this evaluation with those previous evaluations, as they were with entirely different AI models, I tried to find additional reasons the models would have flagged the #25 and #26 input entries. Also knowing that I had to look at the mouseover data for these jacks before realizing they were called "#25 input" and "#26 input", I only would have guessed that if given enough time, that they could have been numbers as such the first time I used them. I initially thought they were simply #1 L and #1 R, as the numbering across the top of the inputs only lists 1-16. However, knowing what they are called makes the lower inputs numbering actually make sense, as the Level CV jacks are named "#49 input" through "#64 input", and the Pan CV jacks are "#65 input" through "#80 input", however, these being followed by the far right X and Y inputs having been named "#81 input" and "#82 input" does throw me off, as, for the first row, when the numbering reaches "#16 input" then jumps over to the AUX RETURN jacks, they skip up to "#21 input" through "#24 input", and again on the row beneath that, skipping from "#40 input" as the 16th channel R input up to AUX RETURN's R inputs numbered "#45 input" through "#48 input." As there is that skip because of a blank spot where a jack could fit but doesn't, why then are the GROUP XFADE inputs for X and Y numbered "#81 input" and "#82 input" after skipping over 4 potential jack slots that are blank instead of skipping from "#80 input" up to "#85 input"? It seems that there are just some module jack naming schemes that I will never figure out without documentation or the simple act of hovering the mouse cursor over them. 
+
+¯\_(ツ)_/¯
