@@ -1,0 +1,85 @@
+DefinitiveID,EngineerID,ColorHex,ColorName,SourceModule,SourceOutputID,SourceJack,DestinationModule,DestinationInputID,DestinationJack,SignalDomain,ActualCableID
+ACT001,C047.2,#ff5252,Red,Host MIDI,0,V/Oct Output,Phasor Generator,5,V/Oct Input,Pitch CV,7959143478169174
+ACT002,C046.2,#67ff52,Green,Befaco Mixer,1,3+4 (Master) Output,HexMix VCA,1,Channel 2 Input,Audio,7864158663923278
+ACT003,C031,#a852ff,Violet,MUS-X Delay,0,L Output,Plateau,0,L Input,Audio,1883278300780590
+ACT004,C032,#e952ff,Purple,MUS-X Delay,1,R Output,Plateau,1,R Input,Audio,1046016077938950
+ACT005,C029.2,#ffd452,Yellow,Phasor Generator,2,Jitter Output,Phasor Generator,1,Phase CV Input,Modulation CV,2432132982700899
+ACT006,C043.1,#e8ff52,Yellow-Green,Phasor Generator,3,Phasor Output,Phasor Generator,4,Frequency CV Input,CV Generation,7765900054481171
+ACT007,C047.1,#a8ff52,Yellow-Green,Host MIDI,0,V/Oct Output,MSM Rogue,1,V/OCT Input,Pitch CV,1366162118976999
+ACT008,C051.2,#a852ff,Violet,Phasor -> Waveforms,6,+/- 5V Output,Dual Atenuverter,1,IN 1 Input,Audio,8509294696818779
+ACT009,C051.1,#ff52d4,Magenta,Phasor -> Waveforms,5,+/- 5V Output,KOCMOC SVF,0,FM CV Input,Modulation CV,7938416764493028
+ACT010,C065,#e952ff,Purple,Benjolin Oscillator,5,PWM Output,Phasor -> Waveforms,0,Phasor In Input,CV Generator,6378074069031086
+ACT011,C061,#ffd452,Yellow,Benjolin Oscillator,4,XOR Output,Befaco Mixer,1,Channel 2 Input,Audio,3971198009716954
+ACT012,C062,#a8ff52,Yellow-Green,Benjolin Oscillator,2,PULSE1 Output,Befaco Mixer,2,Channel 3 Input,Audio,655994224834854
+ACT013,C063,#52beff,Light Blue,MSM Rogue,5,HWRS Output,Befaco Mixer,3,Channel 4 Input,Audio,267932322549033
+ACT014,C049.1,#527dff,Blue,Chaotic Attractors,1,Out X Output,Benjolin Oscillator,0,OSC2 CV2 (Tri1) CV Input,Modulation CV,4802301416359155
+ACT015,C050.1,#6752ff,Navy Blue,Chaotic Attractors,0,Out Y Output,Benjolin Oscillator,1,OSC1 CV1 (Tri2) CV Input,Modulation CV,8667634813265897
+ACT016,C066,#6752ff,Navy Blue,Phasor -> Waveforms,5,+/- 5V Triangle Output,Dual Atenuverter,0,IN Input,Audio,8136141564742225
+ACT017,C009,#52ffff,Cyan,4Rounds #1,12,Round Four Output 2,4Rounds #1,0,Round One Input 1,Clock,8902992473279864
+ACT018,C005,#a852ff,Violet,Master Clock x4,10,CLOCK x(1) Output 2,Host MIDI,10,Stop Input,Trigger/Gate,3942350471822378
+ACT019,C035,#ff52d4,Magenta,Dexter,1,A L Output,MUS-X Delay,3,L/Mono Input,Audio,3568586656182087
+ACT020,C036,#52ffff,Cyan,Dexter,0,A R Output,MUS-X Delay,2,R Input,Audio,1800799342283972
+ACT021,C007,#a8ff52,Yellow-Green,Master Clock x4,11,CLOCK x(1) Output 4,4Rounds #2,10,Round One Input 11,Clock,3642181139117345
+ACT022,C011,#ff5252,Red,4Rounds #1,8,Round Three Output 1,Dexter,19,Operator 1 Shape CV 2 Input,Modulation CV,7238544114127744
+ACT023,C026,#67ff52,Green,4Rounds #2,5,Second Round Output 3,Plateau,15,PreDelay CV Input,Modulation CV,2843988223383032
+ACT024,C001,#e8ff52,Yellow-Green,Master Clock x4,1,CLOCK x(-6) Output 3,4Rounds #1,11,Round One Input 12,Clock,7838941975503141
+ACT025,C010.2,#ffd452,Yellow,4Rounds #1,0,Round Four Output 1,Dexter,17,Operator 3 Shape CV 2 Input,Modulation CV,3968896151174114
+ACT026,C033,#ff5252,Red,Plateau,0,L Out Output,mscHack 16 Channel Mixer,0,#1 Input,Audio,8585082581390494
+ACT027,C034,#ff9352,Orange,Plateau,1,R Out Output,mscHack 16 Channel Mixer,24,#25 Input,Audio,5191655946675628
+ACT028,C057,#e8ff52,Yellow-Green,mscHack 16 Channel Mixer,0,R Output,Host Audio,0,Right Input,Audio,8894685503129112
+ACT029,C056,#a8ff52,Yellow-Green,mscHack 16 Channel Mixer,1,L Output,Host Audio,1,Left/M Input,Audio,1666556460667090
+ACT030,C060.2,#6752ff,Navy Blue,HexMix VCA,5,OUT Output,VCV VCA,0,CV IN Input,Trigger/Gate,7628362717647600
+ACT031,C060.1,#ff5293,Pink,HexMix VCA,5,OUT Output,VCV VCA,1,Channel Input,Audio,3771257032804358
+ACT032,C012,#e8ff52,Yellow-Green,4Rounds #1,5,Round Three Output 2,Dexter,29,Operator 3 Mod 2 CV Input,Modulation CV,8911112907622986
+ACT033,C039.2,#a8ff52,Yellow-Green,Dexter,2,OP 1 Output,mscHack 16 Channel Mixer,2,#3 Input,Audio,2597465487209193
+ACT034,C040.3,#67ff52,Green,Dexter,3,OP 2 Output,mscHack 16 Channel Mixer,3,#4 Input,Audio,2081912975998414
+ACT035,C041.2,#52ff7d,Green,Dexter,4,OP 3 Output,mscHack 16 Channel Mixer,4,#5 Input,Audio,6457148967686427
+ACT036,C042,#52ffbe,Emerald,Dexter,5,OP 4 Output,mscHack 16 Channel Mixer,5,#6 Input,Audio,8798251495617650
+ACT037,C058.1,#e8ff52,Yellow-Green,VCV VCA,0,OUT Output,Sapphire Echo,0,IN L Input,Audio,7514672045903045
+ACT038,C021,#ff9352,Orange,4Rounds #2,13,Round Four Output 2,4Rounds #2,5,First Round Input 4,Trigger,6361873666278505
+ACT039,C028,#52ff7d,Green,4Rounds #2,10,Second Round Output 7,Dexter,2,Operator 4 Wave CV 2 Input,Modulation CV,8143216649885612
+ACT040,C053,#a8ff52,Yellow-Green,KOCMOC SVF,0,OUT Output,HexMix VCA,2,Channel 3 Input,Audio,8142583163415317
+ACT041,C054,#52ff7d,Green,Sapphire Echo,0,SEND L Output,mscHack 16 Channel Mixer,1,#2 Input,Audio,3040167507156951
+ACT042,C055,#52ffbe,Emerald,Sapphire Echo,1,SEND R Output,mscHack 16 Channel Mixer,25,#26 Input,Audio,2592775644433805
+ACT043,C016,#52ffff,Cyan,4Rounds #1,2,Round Two Output 3,Dexter,31,Operator 2 Shape CV 2 Input,Modulation CV,3009502979261449
+ACT044,C003,#527dff,Blue,Master Clock x4,4,CLOCK x(6) Output 1,4Rounds #1,12,Round One Input 13,Clock,3587844695909714
+ACT045,C018,#6752ff,Navy Blue,4Rounds #1,6,Round Two Output 7,Plateau,10,Reverb Filter High Cut CV Input,Modulation CV,6777327485449601
+ACT046,C014,#e952ff,Purple,4Rounds #1,11,Round Three Output 4,Plateau,11,Reverb Filter Low Cut CV Input,Modulation CV,8509066371140162
+ACT047,C027,#ff52d4,Magenta,4Rounds #2,2,Second Round Output 6,Plateau,4,Hold Input,Trigger/Gate,6784013986993707
+ACT048,C008,#ff5252,Red,Master Clock x4,15,CLOCK x(10) Output 4,4Rounds #1,16,TRIG Input,Trigger/Gate,4628987344715710
+ACT049,C002,#ff9352,Orange,Master Clock x4,3,CLOCK x(-6) Output 4,4Rounds #2,16,TRIG Input,Trigger/Gate,216086769949947
+ACT050,C039.1,#a8ff52,Yellow-Green,Dexter,2,OP 1 Output,Chaotic Attractors,3,Chaos A Input,Modulation CV,2138100675058619
+ACT051,C040.1,#67ff52,Green,Dexter,3,OP 2 Output,Chaotic Attractors,4,Chaos B CV Input,Modulation CV,6381301862245259
+ACT052,C048,#52ffff,Cyan,MSM Rogue,3,Saw Output,Chaotic Attractors,2,S. Rate CV Input,Modulation CV,8839370828729060
+ACT053,C049.2,#527dff,Blue,Chaotic Attractors,1,Out X Output,KOCMOC SVF,2,V/OCT VC Input,Modulation CV,7188787385326737
+ACT054,C046.1,#a852ff,Violet,Befaco Mixer,1,3+4 (Master) Output,Phasor -> LFO,4,Curve CV Input,Modulation CV,2948904017172349
+ACT055,C037.1,#52beff,Light Blue,Phasor -> LFO,1,Tri Output #1,Dexter,1,Inv Input,Modulation CV,2212121699505022
+ACT056,C037.2,#e952ff,Purple,Phasor -> LFO,1,Tri Output #1,Phasor -> LFO,1, Skew CV Input,Modulation CV,3281729056614236
+ACT057,C030,#ff5252,Red,Dual Atenuverter,1,Out 2 Output,4Rounds #2,8,First Round Input 9,CV Generation,138054960095352
+ACT058,C004,#6752ff,Navy Blue,Master Clock x4,8,CLOCK x(1) Output 1,4Rounds #2,13,Round One Input 14,Clock,709836283095313
+ACT059,C022,#ffd452,Yellow,4Rounds #2,12,Round Four Output 1,4Rounds #2,3,First Round Input 6,Trigger,277681543238874
+ACT060,C019,#ff9352,Orange,Phasor -> Waveforms,3,+/- 5V Square Output,4Rounds #1,9,First Round Input 5,CV Generation,7841893712275186
+ACT061,C020,#ffd452,Yellow,Phasor -> Waveforms,9,0-10V Ramp Output,4Rounds #1,4,First Round Input 10,CV Generation,6572344646165361
+ACT062,C023,#52ff7d,Green,4Rounds #2,6,Round Three Output 2,Dexter,54,Operator 3 Mod 1 Input,Modulation CV,6225293611141512
+ACT063,C038,#52ffff,Cyan,Benjolin Oscillator,1,TRI2 Output,Dexter,55,Operator 4 Shape CV 2 Input,Modulation CV,7930375177932476
+ACT064,C029.3,#a852ff,Violet,Phasor Generator,2,Jitter Output,Dexter,51,Operator 4 Shape CV 1 Input,Modulation CV,8719903741655458
+ACT065,C043.2,#ff52d4,Magenta,Phasor Generator,0,Phasor Output,Phasor Generator,0,Pulse Width CV Input,CV Generation,8975941289786866
+ACT066,C044,#ff5293,Pink,Phasor Generator,1,Pulses Output,Phasor Generator,3,Pulses Per Cycle CV Input,Modulation CV,2369394898539439
+ACT067,C045,#ff5252,Red,Phasor Generator,0,Finish Output,Phasor Generator,2,Jitter CV Input,Modulation CV,3408572482911324
+ACT068,C025,#ff5252,Red,4Rounds #2,1,Second Round Output 2,MUS-X Delay,1,Feedback CV Input,Modulation CV,4602893828199568
+ACT069,C029.1,#ff9352,Orange,Phasor Generator,2,Jitter Output,4Rounds #2,2,First Round Input 3,CV Generation,8755420962102148
+ACT070,C006,#ff5293,Pink,Master Clock x4,9,CLOCK x(1) Output 3,Sapphire Echo,12,CLOCK Input,Trigger/Gate,2113236888366738
+ACT071,C058.2,#e8ff52,Yellow-Green,VCV VCA,0,OUT Output,Sapphire Echo,1,IN R Input,Audio,2090462598999381
+ACT072,C010.1,#52beff,Light Blue,4Rounds #1,13,Round Four Output 1,4Rounds #1,8,Round One Input 9,Clock,1845774161196734
+ACT073,C010.3,#ff52d4,Magenta,4Rounds #1,13,Round Four Output 1,4Rounds #1,6,Round One Input 7,Clock,5585231117570705
+ACT074,C015,#ffd452,Yellow,4Rounds #1,13,Round Two Output 1,Dexter,43,Operator 1 Pitch CV 2 Input,Modulation CV,4763749681417035
+ACT075,C017,#ff9352,Orange,4Rounds #1,9,Round Two Output 6,Dexter,34,Operator 2 Pitch CV 2 Input,Modulation CV,2583301133389715
+ACT076,C013,#e8ff52,Yellow-Green,4Rounds #1,10,Round Three Output 3,MSM Rogue,4,PW CV Input,Modulation CV,5731119026544687
+ACT077,C024,#ff5252,Red,4Rounds #2,9,Round Three Output 3,Dexter,33,Detune CV Input,Modulation CV,5920089445742911
+ACT078,C040.2,#52ff7d,Green,Dexter,3,OP 2 Output,Chaotic Attractors,5,Chaos C CV Input,Modulation CV,8754037088143674
+ACT079,C041.1,#52ffbe,Emerald,Dexter,4,OP 3 Output,Chaotic Attractors,6,Chaos D CV Input,Modulation CV,855431990399123
+ACT080,C043.3,#ff9352,Orange,Phasor Generator,0,Phasor Output,Phasor -> LFO,0,Phasor Input,CV Generation,5115469101486975
+ACT081,C050.2,#6752ff,Navy Blue,Chaotic Attractors,0,Out Y Output,KOCMOC SVF,1,In Input,Audio,746710062397781
+ACT082,C059,#ffd452,Yellow,MSM Rogue,4,Square Output,Sapphire Echo,3,Feedback CV Input,Modulation CV,5395457538387878
+ACT083,C064,#52ffff,Cyan,MSM Rogue,0,Sin Output,MSM Rogue,2,LIN Input,Audio,5792317649070893
+ACT084,C052,#e8ff52,Yellow-Green,Befaco Mixer,0,1+2 Output,HexMix VCA,0,Channel 1 Input,Audio,5320704787896171

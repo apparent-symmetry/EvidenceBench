@@ -1,0 +1,12 @@
+{
+  "module": "MasterClockx4",
+  "cardinal_version": "26.02",
+  "references": [
+    {
+      "file": "masterclockx4-panel-cardinal-26.02.png",
+      "description": "Panel screenshot showing Chain In, Chain Out, BPM/global controls, and all four channel sections.",
+      "evidence_type": "user-provided panel screenshot",
+      "mode": "Not specified"
+    }
+  ]
+}

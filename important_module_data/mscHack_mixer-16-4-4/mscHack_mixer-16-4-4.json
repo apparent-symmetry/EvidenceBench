@@ -1,0 +1,862 @@
+{
+  "schema_version": "1.0.0",
+  "module": {
+    "manufacturer": "mscHack",
+    "display_name": "16 Channel Mixer",
+    "model_slug": "Mix_16_4_4",
+    "source_file": "Mixer_16_4_4.cpp",
+    "shared_implementation": "Mixer_x_x_x.hpp",
+    "cardinal_version": "26.02",
+    "source_repository": "https://github.com/CardinalModules/mscHack",
+    "source_commit": "e5c6048071b9e1fc34b4a97072f1966b88235455",
+    "source_files": [
+      "https://github.com/CardinalModules/mscHack/blob/e5c6048071b9e1fc34b4a97072f1966b88235455/src/Mixer_16_4_4.cpp",
+      "https://github.com/CardinalModules/mscHack/blob/e5c6048071b9e1fc34b4a97072f1966b88235455/src/Mixer_x_x_x.hpp"
+    ],
+    "source_model_identifier": "Mix_16_4_4",
+    "source_constants": {
+      "nCHANNELS": 24,
+      "nINCHANNELS": 16,
+      "nGROUPS": 4,
+      "nAUX": 4
+    }
+  },
+  "numbering": {
+    "source_index_base": 0,
+    "dissector_port_number_base": 1,
+    "conversion": "dissector_port_number = source_index + 1"
+  },
+  "inputs": [
+    {
+      "index": 0,
+      "dissector_port_number": 1,
+      "label": "Channel 1 L",
+      "section": "Stereo channel inputs",
+      "visibility": "visible",
+      "physical_location": "Top input row, channel column 1"
+    },
+    {
+      "index": 1,
+      "dissector_port_number": 2,
+      "label": "Channel 2 L",
+      "section": "Stereo channel inputs",
+      "visibility": "visible",
+      "physical_location": "Top input row, channel column 2"
+    },
+    {
+      "index": 2,
+      "dissector_port_number": 3,
+      "label": "Channel 3 L",
+      "section": "Stereo channel inputs",
+      "visibility": "visible",
+      "physical_location": "Top input row, channel column 3"
+    },
+    {
+      "index": 3,
+      "dissector_port_number": 4,
+      "label": "Channel 4 L",
+      "section": "Stereo channel inputs",
+      "visibility": "visible",
+      "physical_location": "Top input row, channel column 4"
+    },
+    {
+      "index": 4,
+      "dissector_port_number": 5,
+      "label": "Channel 5 L",
+      "section": "Stereo channel inputs",
+      "visibility": "visible",
+      "physical_location": "Top input row, channel column 5"
+    },
+    {
+      "index": 5,
+      "dissector_port_number": 6,
+      "label": "Channel 6 L",
+      "section": "Stereo channel inputs",
+      "visibility": "visible",
+      "physical_location": "Top input row, channel column 6"
+    },
+    {
+      "index": 6,
+      "dissector_port_number": 7,
+      "label": "Channel 7 L",
+      "section": "Stereo channel inputs",
+      "visibility": "visible",
+      "physical_location": "Top input row, channel column 7"
+    },
+    {
+      "index": 7,
+      "dissector_port_number": 8,
+      "label": "Channel 8 L",
+      "section": "Stereo channel inputs",
+      "visibility": "visible",
+      "physical_location": "Top input row, channel column 8"
+    },
+    {
+      "index": 8,
+      "dissector_port_number": 9,
+      "label": "Channel 9 L",
+      "section": "Stereo channel inputs",
+      "visibility": "visible",
+      "physical_location": "Top input row, channel column 9"
+    },
+    {
+      "index": 9,
+      "dissector_port_number": 10,
+      "label": "Channel 10 L",
+      "section": "Stereo channel inputs",
+      "visibility": "visible",
+      "physical_location": "Top input row, channel column 10"
+    },
+    {
+      "index": 10,
+      "dissector_port_number": 11,
+      "label": "Channel 11 L",
+      "section": "Stereo channel inputs",
+      "visibility": "visible",
+      "physical_location": "Top input row, channel column 11"
+    },
+    {
+      "index": 11,
+      "dissector_port_number": 12,
+      "label": "Channel 12 L",
+      "section": "Stereo channel inputs",
+      "visibility": "visible",
+      "physical_location": "Top input row, channel column 12"
+    },
+    {
+      "index": 12,
+      "dissector_port_number": 13,
+      "label": "Channel 13 L",
+      "section": "Stereo channel inputs",
+      "visibility": "visible",
+      "physical_location": "Top input row, channel column 13"
+    },
+    {
+      "index": 13,
+      "dissector_port_number": 14,
+      "label": "Channel 14 L",
+      "section": "Stereo channel inputs",
+      "visibility": "visible",
+      "physical_location": "Top input row, channel column 14"
+    },
+    {
+      "index": 14,
+      "dissector_port_number": 15,
+      "label": "Channel 15 L",
+      "section": "Stereo channel inputs",
+      "visibility": "visible",
+      "physical_location": "Top input row, channel column 15"
+    },
+    {
+      "index": 15,
+      "dissector_port_number": 16,
+      "label": "Channel 16 L",
+      "section": "Stereo channel inputs",
+      "visibility": "visible",
+      "physical_location": "Top input row, channel column 16"
+    },
+    {
+      "index": 16,
+      "dissector_port_number": 17,
+      "label": "Group 1 L input slot",
+      "section": "Hidden group input slots",
+      "visibility": "hidden",
+      "physical_location": "Top input row, group column 1",
+      "note": "Port is instantiated in source but its panel widget is explicitly hidden."
+    },
+    {
+      "index": 17,
+      "dissector_port_number": 18,
+      "label": "Group 2 L input slot",
+      "section": "Hidden group input slots",
+      "visibility": "hidden",
+      "physical_location": "Top input row, group column 2",
+      "note": "Port is instantiated in source but its panel widget is explicitly hidden."
+    },
+    {
+      "index": 18,
+      "dissector_port_number": 19,
+      "label": "Group 3 L input slot",
+      "section": "Hidden group input slots",
+      "visibility": "hidden",
+      "physical_location": "Top input row, group column 3",
+      "note": "Port is instantiated in source but its panel widget is explicitly hidden."
+    },
+    {
+      "index": 19,
+      "dissector_port_number": 20,
+      "label": "Group 4 L input slot",
+      "section": "Hidden group input slots",
+      "visibility": "hidden",
+      "physical_location": "Top input row, group column 4",
+      "note": "Port is instantiated in source but its panel widget is explicitly hidden."
+    },
+    {
+      "index": 20,
+      "dissector_port_number": 21,
+      "label": "AUX Return 1 L",
+      "section": "AUX Return stereo inputs",
+      "visibility": "visible",
+      "physical_location": "Top input row, AUX Return column 1"
+    },
+    {
+      "index": 21,
+      "dissector_port_number": 22,
+      "label": "AUX Return 2 L",
+      "section": "AUX Return stereo inputs",
+      "visibility": "visible",
+      "physical_location": "Top input row, AUX Return column 2"
+    },
+    {
+      "index": 22,
+      "dissector_port_number": 23,
+      "label": "AUX Return 3 L",
+      "section": "AUX Return stereo inputs",
+      "visibility": "visible",
+      "physical_location": "Top input row, AUX Return column 3"
+    },
+    {
+      "index": 23,
+      "dissector_port_number": 24,
+      "label": "AUX Return 4 L",
+      "section": "AUX Return stereo inputs",
+      "visibility": "visible",
+      "physical_location": "Top input row, AUX Return column 4"
+    },
+    {
+      "index": 24,
+      "dissector_port_number": 25,
+      "label": "Channel 1 R",
+      "section": "Stereo channel inputs",
+      "visibility": "visible",
+      "physical_location": "Second input row, channel column 1"
+    },
+    {
+      "index": 25,
+      "dissector_port_number": 26,
+      "label": "Channel 2 R",
+      "section": "Stereo channel inputs",
+      "visibility": "visible",
+      "physical_location": "Second input row, channel column 2"
+    },
+    {
+      "index": 26,
+      "dissector_port_number": 27,
+      "label": "Channel 3 R",
+      "section": "Stereo channel inputs",
+      "visibility": "visible",
+      "physical_location": "Second input row, channel column 3"
+    },
+    {
+      "index": 27,
+      "dissector_port_number": 28,
+      "label": "Channel 4 R",
+      "section": "Stereo channel inputs",
+      "visibility": "visible",
+      "physical_location": "Second input row, channel column 4"
+    },
+    {
+      "index": 28,
+      "dissector_port_number": 29,
+      "label": "Channel 5 R",
+      "section": "Stereo channel inputs",
+      "visibility": "visible",
+      "physical_location": "Second input row, channel column 5"
+    },
+    {
+      "index": 29,
+      "dissector_port_number": 30,
+      "label": "Channel 6 R",
+      "section": "Stereo channel inputs",
+      "visibility": "visible",
+      "physical_location": "Second input row, channel column 6"
+    },
+    {
+      "index": 30,
+      "dissector_port_number": 31,
+      "label": "Channel 7 R",
+      "section": "Stereo channel inputs",
+      "visibility": "visible",
+      "physical_location": "Second input row, channel column 7"
+    },
+    {
+      "index": 31,
+      "dissector_port_number": 32,
+      "label": "Channel 8 R",
+      "section": "Stereo channel inputs",
+      "visibility": "visible",
+      "physical_location": "Second input row, channel column 8"
+    },
+    {
+      "index": 32,
+      "dissector_port_number": 33,
+      "label": "Channel 9 R",
+      "section": "Stereo channel inputs",
+      "visibility": "visible",
+      "physical_location": "Second input row, channel column 9"
+    },
+    {
+      "index": 33,
+      "dissector_port_number": 34,
+      "label": "Channel 10 R",
+      "section": "Stereo channel inputs",
+      "visibility": "visible",
+      "physical_location": "Second input row, channel column 10"
+    },
+    {
+      "index": 34,
+      "dissector_port_number": 35,
+      "label": "Channel 11 R",
+      "section": "Stereo channel inputs",
+      "visibility": "visible",
+      "physical_location": "Second input row, channel column 11"
+    },
+    {
+      "index": 35,
+      "dissector_port_number": 36,
+      "label": "Channel 12 R",
+      "section": "Stereo channel inputs",
+      "visibility": "visible",
+      "physical_location": "Second input row, channel column 12"
+    },
+    {
+      "index": 36,
+      "dissector_port_number": 37,
+      "label": "Channel 13 R",
+      "section": "Stereo channel inputs",
+      "visibility": "visible",
+      "physical_location": "Second input row, channel column 13"
+    },
+    {
+      "index": 37,
+      "dissector_port_number": 38,
+      "label": "Channel 14 R",
+      "section": "Stereo channel inputs",
+      "visibility": "visible",
+      "physical_location": "Second input row, channel column 14"
+    },
+    {
+      "index": 38,
+      "dissector_port_number": 39,
+      "label": "Channel 15 R",
+      "section": "Stereo channel inputs",
+      "visibility": "visible",
+      "physical_location": "Second input row, channel column 15"
+    },
+    {
+      "index": 39,
+      "dissector_port_number": 40,
+      "label": "Channel 16 R",
+      "section": "Stereo channel inputs",
+      "visibility": "visible",
+      "physical_location": "Second input row, channel column 16"
+    },
+    {
+      "index": 40,
+      "dissector_port_number": 41,
+      "label": "Group 1 R input slot",
+      "section": "Hidden group input slots",
+      "visibility": "hidden",
+      "physical_location": "Second input row, group column 1",
+      "note": "Port is instantiated in source but its panel widget is explicitly hidden."
+    },
+    {
+      "index": 41,
+      "dissector_port_number": 42,
+      "label": "Group 2 R input slot",
+      "section": "Hidden group input slots",
+      "visibility": "hidden",
+      "physical_location": "Second input row, group column 2",
+      "note": "Port is instantiated in source but its panel widget is explicitly hidden."
+    },
+    {
+      "index": 42,
+      "dissector_port_number": 43,
+      "label": "Group 3 R input slot",
+      "section": "Hidden group input slots",
+      "visibility": "hidden",
+      "physical_location": "Second input row, group column 3",
+      "note": "Port is instantiated in source but its panel widget is explicitly hidden."
+    },
+    {
+      "index": 43,
+      "dissector_port_number": 44,
+      "label": "Group 4 R input slot",
+      "section": "Hidden group input slots",
+      "visibility": "hidden",
+      "physical_location": "Second input row, group column 4",
+      "note": "Port is instantiated in source but its panel widget is explicitly hidden."
+    },
+    {
+      "index": 44,
+      "dissector_port_number": 45,
+      "label": "AUX Return 1 R",
+      "section": "AUX Return stereo inputs",
+      "visibility": "visible",
+      "physical_location": "Second input row, AUX Return column 1"
+    },
+    {
+      "index": 45,
+      "dissector_port_number": 46,
+      "label": "AUX Return 2 R",
+      "section": "AUX Return stereo inputs",
+      "visibility": "visible",
+      "physical_location": "Second input row, AUX Return column 2"
+    },
+    {
+      "index": 46,
+      "dissector_port_number": 47,
+      "label": "AUX Return 3 R",
+      "section": "AUX Return stereo inputs",
+      "visibility": "visible",
+      "physical_location": "Second input row, AUX Return column 3"
+    },
+    {
+      "index": 47,
+      "dissector_port_number": 48,
+      "label": "AUX Return 4 R",
+      "section": "AUX Return stereo inputs",
+      "visibility": "visible",
+      "physical_location": "Second input row, AUX Return column 4"
+    },
+    {
+      "index": 48,
+      "dissector_port_number": 49,
+      "label": "Channel 1 Level CV",
+      "section": "Level CV",
+      "visibility": "visible",
+      "physical_location": "Level CV row, channel column 1"
+    },
+    {
+      "index": 49,
+      "dissector_port_number": 50,
+      "label": "Channel 2 Level CV",
+      "section": "Level CV",
+      "visibility": "visible",
+      "physical_location": "Level CV row, channel column 2"
+    },
+    {
+      "index": 50,
+      "dissector_port_number": 51,
+      "label": "Channel 3 Level CV",
+      "section": "Level CV",
+      "visibility": "visible",
+      "physical_location": "Level CV row, channel column 3"
+    },
+    {
+      "index": 51,
+      "dissector_port_number": 52,
+      "label": "Channel 4 Level CV",
+      "section": "Level CV",
+      "visibility": "visible",
+      "physical_location": "Level CV row, channel column 4"
+    },
+    {
+      "index": 52,
+      "dissector_port_number": 53,
+      "label": "Channel 5 Level CV",
+      "section": "Level CV",
+      "visibility": "visible",
+      "physical_location": "Level CV row, channel column 5"
+    },
+    {
+      "index": 53,
+      "dissector_port_number": 54,
+      "label": "Channel 6 Level CV",
+      "section": "Level CV",
+      "visibility": "visible",
+      "physical_location": "Level CV row, channel column 6"
+    },
+    {
+      "index": 54,
+      "dissector_port_number": 55,
+      "label": "Channel 7 Level CV",
+      "section": "Level CV",
+      "visibility": "visible",
+      "physical_location": "Level CV row, channel column 7"
+    },
+    {
+      "index": 55,
+      "dissector_port_number": 56,
+      "label": "Channel 8 Level CV",
+      "section": "Level CV",
+      "visibility": "visible",
+      "physical_location": "Level CV row, channel column 8"
+    },
+    {
+      "index": 56,
+      "dissector_port_number": 57,
+      "label": "Channel 9 Level CV",
+      "section": "Level CV",
+      "visibility": "visible",
+      "physical_location": "Level CV row, channel column 9"
+    },
+    {
+      "index": 57,
+      "dissector_port_number": 58,
+      "label": "Channel 10 Level CV",
+      "section": "Level CV",
+      "visibility": "visible",
+      "physical_location": "Level CV row, channel column 10"
+    },
+    {
+      "index": 58,
+      "dissector_port_number": 59,
+      "label": "Channel 11 Level CV",
+      "section": "Level CV",
+      "visibility": "visible",
+      "physical_location": "Level CV row, channel column 11"
+    },
+    {
+      "index": 59,
+      "dissector_port_number": 60,
+      "label": "Channel 12 Level CV",
+      "section": "Level CV",
+      "visibility": "visible",
+      "physical_location": "Level CV row, channel column 12"
+    },
+    {
+      "index": 60,
+      "dissector_port_number": 61,
+      "label": "Channel 13 Level CV",
+      "section": "Level CV",
+      "visibility": "visible",
+      "physical_location": "Level CV row, channel column 13"
+    },
+    {
+      "index": 61,
+      "dissector_port_number": 62,
+      "label": "Channel 14 Level CV",
+      "section": "Level CV",
+      "visibility": "visible",
+      "physical_location": "Level CV row, channel column 14"
+    },
+    {
+      "index": 62,
+      "dissector_port_number": 63,
+      "label": "Channel 15 Level CV",
+      "section": "Level CV",
+      "visibility": "visible",
+      "physical_location": "Level CV row, channel column 15"
+    },
+    {
+      "index": 63,
+      "dissector_port_number": 64,
+      "label": "Channel 16 Level CV",
+      "section": "Level CV",
+      "visibility": "visible",
+      "physical_location": "Level CV row, channel column 16"
+    },
+    {
+      "index": 64,
+      "dissector_port_number": 65,
+      "label": "Channel 1 Pan CV",
+      "section": "Pan CV",
+      "visibility": "visible",
+      "physical_location": "Pan CV row, channel column 1"
+    },
+    {
+      "index": 65,
+      "dissector_port_number": 66,
+      "label": "Channel 2 Pan CV",
+      "section": "Pan CV",
+      "visibility": "visible",
+      "physical_location": "Pan CV row, channel column 2"
+    },
+    {
+      "index": 66,
+      "dissector_port_number": 67,
+      "label": "Channel 3 Pan CV",
+      "section": "Pan CV",
+      "visibility": "visible",
+      "physical_location": "Pan CV row, channel column 3"
+    },
+    {
+      "index": 67,
+      "dissector_port_number": 68,
+      "label": "Channel 4 Pan CV",
+      "section": "Pan CV",
+      "visibility": "visible",
+      "physical_location": "Pan CV row, channel column 4"
+    },
+    {
+      "index": 68,
+      "dissector_port_number": 69,
+      "label": "Channel 5 Pan CV",
+      "section": "Pan CV",
+      "visibility": "visible",
+      "physical_location": "Pan CV row, channel column 5"
+    },
+    {
+      "index": 69,
+      "dissector_port_number": 70,
+      "label": "Channel 6 Pan CV",
+      "section": "Pan CV",
+      "visibility": "visible",
+      "physical_location": "Pan CV row, channel column 6"
+    },
+    {
+      "index": 70,
+      "dissector_port_number": 71,
+      "label": "Channel 7 Pan CV",
+      "section": "Pan CV",
+      "visibility": "visible",
+      "physical_location": "Pan CV row, channel column 7"
+    },
+    {
+      "index": 71,
+      "dissector_port_number": 72,
+      "label": "Channel 8 Pan CV",
+      "section": "Pan CV",
+      "visibility": "visible",
+      "physical_location": "Pan CV row, channel column 8"
+    },
+    {
+      "index": 72,
+      "dissector_port_number": 73,
+      "label": "Channel 9 Pan CV",
+      "section": "Pan CV",
+      "visibility": "visible",
+      "physical_location": "Pan CV row, channel column 9"
+    },
+    {
+      "index": 73,
+      "dissector_port_number": 74,
+      "label": "Channel 10 Pan CV",
+      "section": "Pan CV",
+      "visibility": "visible",
+      "physical_location": "Pan CV row, channel column 10"
+    },
+    {
+      "index": 74,
+      "dissector_port_number": 75,
+      "label": "Channel 11 Pan CV",
+      "section": "Pan CV",
+      "visibility": "visible",
+      "physical_location": "Pan CV row, channel column 11"
+    },
+    {
+      "index": 75,
+      "dissector_port_number": 76,
+      "label": "Channel 12 Pan CV",
+      "section": "Pan CV",
+      "visibility": "visible",
+      "physical_location": "Pan CV row, channel column 12"
+    },
+    {
+      "index": 76,
+      "dissector_port_number": 77,
+      "label": "Channel 13 Pan CV",
+      "section": "Pan CV",
+      "visibility": "visible",
+      "physical_location": "Pan CV row, channel column 13"
+    },
+    {
+      "index": 77,
+      "dissector_port_number": 78,
+      "label": "Channel 14 Pan CV",
+      "section": "Pan CV",
+      "visibility": "visible",
+      "physical_location": "Pan CV row, channel column 14"
+    },
+    {
+      "index": 78,
+      "dissector_port_number": 79,
+      "label": "Channel 15 Pan CV",
+      "section": "Pan CV",
+      "visibility": "visible",
+      "physical_location": "Pan CV row, channel column 15"
+    },
+    {
+      "index": 79,
+      "dissector_port_number": 80,
+      "label": "Channel 16 Pan CV",
+      "section": "Pan CV",
+      "visibility": "visible",
+      "physical_location": "Pan CV row, channel column 16"
+    },
+    {
+      "index": 80,
+      "dissector_port_number": 81,
+      "label": "Group XFade X",
+      "section": "Group XFade",
+      "visibility": "visible",
+      "physical_location": "Right side, upper XFade jack"
+    },
+    {
+      "index": 81,
+      "dissector_port_number": 82,
+      "label": "Group XFade Y",
+      "section": "Group XFade",
+      "visibility": "visible",
+      "physical_location": "Right side, lower XFade jack"
+    }
+  ],
+  "outputs": [
+    {
+      "index": 0,
+      "dissector_port_number": 1,
+      "label": "Main Audio Out L",
+      "section": "Main outputs",
+      "physical_location": "Bottom-right corner, upper audio output"
+    },
+    {
+      "index": 1,
+      "dissector_port_number": 2,
+      "label": "Main Audio Out R",
+      "section": "Main outputs",
+      "physical_location": "Bottom-right corner, lower audio output"
+    },
+    {
+      "index": 2,
+      "dissector_port_number": 3,
+      "label": "Group 1 L",
+      "section": "Group outputs",
+      "physical_location": "Group strip 1, upper Group Out jack",
+      "note": "Panel labels these Group Out sockets as pre-effect."
+    },
+    {
+      "index": 3,
+      "dissector_port_number": 4,
+      "label": "Group 2 L",
+      "section": "Group outputs",
+      "physical_location": "Group strip 2, upper Group Out jack",
+      "note": "Panel labels these Group Out sockets as pre-effect."
+    },
+    {
+      "index": 4,
+      "dissector_port_number": 5,
+      "label": "Group 3 L",
+      "section": "Group outputs",
+      "physical_location": "Group strip 3, upper Group Out jack",
+      "note": "Panel labels these Group Out sockets as pre-effect."
+    },
+    {
+      "index": 5,
+      "dissector_port_number": 6,
+      "label": "Group 4 L",
+      "section": "Group outputs",
+      "physical_location": "Group strip 4, upper Group Out jack",
+      "note": "Panel labels these Group Out sockets as pre-effect."
+    },
+    {
+      "index": 6,
+      "dissector_port_number": 7,
+      "label": "Group 1 R",
+      "section": "Group outputs",
+      "physical_location": "Group strip 1, lower Group Out jack",
+      "note": "Panel labels these Group Out sockets as pre-effect."
+    },
+    {
+      "index": 7,
+      "dissector_port_number": 8,
+      "label": "Group 2 R",
+      "section": "Group outputs",
+      "physical_location": "Group strip 2, lower Group Out jack",
+      "note": "Panel labels these Group Out sockets as pre-effect."
+    },
+    {
+      "index": 8,
+      "dissector_port_number": 9,
+      "label": "Group 3 R",
+      "section": "Group outputs",
+      "physical_location": "Group strip 3, lower Group Out jack",
+      "note": "Panel labels these Group Out sockets as pre-effect."
+    },
+    {
+      "index": 9,
+      "dissector_port_number": 10,
+      "label": "Group 4 R",
+      "section": "Group outputs",
+      "physical_location": "Group strip 4, lower Group Out jack",
+      "note": "Panel labels these Group Out sockets as pre-effect."
+    },
+    {
+      "index": 10,
+      "dissector_port_number": 11,
+      "label": "AUX 1 L send",
+      "section": "AUX send outputs",
+      "physical_location": "AUX strip 1, upper AUX SEND output"
+    },
+    {
+      "index": 11,
+      "dissector_port_number": 12,
+      "label": "AUX 2 L send",
+      "section": "AUX send outputs",
+      "physical_location": "AUX strip 2, upper AUX SEND output"
+    },
+    {
+      "index": 12,
+      "dissector_port_number": 13,
+      "label": "AUX 3 L send",
+      "section": "AUX send outputs",
+      "physical_location": "AUX strip 3, upper AUX SEND output"
+    },
+    {
+      "index": 13,
+      "dissector_port_number": 14,
+      "label": "AUX 4 L send",
+      "section": "AUX send outputs",
+      "physical_location": "AUX strip 4, upper AUX SEND output"
+    },
+    {
+      "index": 14,
+      "dissector_port_number": 15,
+      "label": "AUX 1 R send",
+      "section": "AUX send outputs",
+      "physical_location": "AUX strip 1, lower AUX SEND output"
+    },
+    {
+      "index": 15,
+      "dissector_port_number": 16,
+      "label": "AUX 2 R send",
+      "section": "AUX send outputs",
+      "physical_location": "AUX strip 2, lower AUX SEND output"
+    },
+    {
+      "index": 16,
+      "dissector_port_number": 17,
+      "label": "AUX 3 R send",
+      "section": "AUX send outputs",
+      "physical_location": "AUX strip 3, lower AUX SEND output"
+    },
+    {
+      "index": 17,
+      "dissector_port_number": 18,
+      "label": "AUX 4 R send",
+      "section": "AUX send outputs",
+      "physical_location": "AUX strip 4, lower AUX SEND output"
+    }
+  ],
+  "functional_notes": [
+    {
+      "status": "source-confirmed",
+      "note": "The four Group L and four Group R input ports are instantiated but their panel widgets are explicitly hidden."
+    },
+    {
+      "status": "source-confirmed",
+      "note": "The 16 main stereo channels use Level CV and Pan CV inputs. Group and AUX channel sections do not use those CV input arrays."
+    },
+    {
+      "status": "source-confirmed",
+      "note": "The Group L/R outputs are generated from the group buses. The panel labels them Group Out, pre effect."
+    },
+    {
+      "status": "source-confirmed",
+      "note": "The AUX L/R outputs are generated from summed AUX sends. Their level controls are the four PARAM_AUXLVL controls."
+    },
+    {
+      "status": "source-confirmed",
+      "note": "AUX Return channels are processed as the final four mixer channels. Their signals are excluded from being sent back into the AUX send buses by the section != SAUX condition."
+    },
+    {
+      "status": "panel-observation",
+      "note": "The four AUX Return input pairs and four AUX send output pairs share the four rightmost colored panel columns. Physical proximity does not mean the AUX Return signals feed the AUX send outputs."
+    },
+    {
+      "status": "not-inferred",
+      "note": "No claim is made about the developer's design rationale for the physical placement of AUX sockets."
+    }
+  ],
+  "reference_image": "references/mscHack_mixer-16-4-4-panel.png"
+}

@@ -1,0 +1,329 @@
+{
+  "schema_version": "1.0.0",
+  "module": {
+    "display_name": "Master Clock x4",
+    "plugin": "mscHack",
+    "model": "MasterClockx4",
+    "cardinal_version": "26.02",
+    "cardinal_repository": "https://github.com/DISTRHO/Cardinal",
+    "cardinal_source_tag": "26.02",
+    "plugin_repository": "https://github.com/CardinalModules/mscHack",
+    "plugin_source_revision": "e5c6048071b9e1fc34b4a97072f1966b88235455",
+    "source_file": "src/MasterClockx4.cpp",
+    "source_url": "https://github.com/CardinalModules/mscHack/blob/e5c6048071b9e1fc34b4a97072f1966b88235455/src/MasterClockx4.cpp"
+  },
+  "port_numbering": {
+    "source_index_base": 0,
+    "dissector_port_number_base": 1,
+    "conversion": "dissector_port_number = source_index + 1"
+  },
+  "source_label_policy": "The inspected source defines port identifiers and indices but does not configure individual Rack port labels for these jacks. source_label is null where no per-port label is configured in the source. Visible panel section labels are recorded in descriptions and visual references.",
+  "inputs": [
+    {
+      "source_enum": "INPUT_EXT_SYNC[0]",
+      "source_index": 0,
+      "dissector_port_number": 1,
+      "source_label": null,
+      "description": "External sync input for channel 1. Panel section label: SYNC TRIGS.",
+      "visual_position_description": "Channel 1, above its SYNC TRIGS output group"
+    },
+    {
+      "source_enum": "INPUT_EXT_SYNC[1]",
+      "source_index": 1,
+      "dissector_port_number": 2,
+      "source_label": null,
+      "description": "External sync input for channel 2. Panel section label: SYNC TRIGS.",
+      "visual_position_description": "Channel 2, above its SYNC TRIGS output group"
+    },
+    {
+      "source_enum": "INPUT_EXT_SYNC[2]",
+      "source_index": 2,
+      "dissector_port_number": 3,
+      "source_label": null,
+      "description": "External sync input for channel 3. Panel section label: SYNC TRIGS.",
+      "visual_position_description": "Channel 3, above its SYNC TRIGS output group"
+    },
+    {
+      "source_enum": "INPUT_EXT_SYNC[3]",
+      "source_index": 3,
+      "dissector_port_number": 4,
+      "source_label": null,
+      "description": "External sync input for channel 4. Panel section label: SYNC TRIGS.",
+      "visual_position_description": "Channel 4, above its SYNC TRIGS output group"
+    },
+    {
+      "source_enum": "INPUT_CHAIN",
+      "source_index": 4,
+      "dissector_port_number": 5,
+      "source_label": "Chain In",
+      "description": "Panel label: Chain In.",
+      "visual_position_description": "Upper-left panel area; above channel sections"
+    }
+  ],
+  "outputs": [
+    {
+      "source_enum": "OUTPUT_CLK[0]",
+      "source_index": 0,
+      "dissector_port_number": 1,
+      "source_label": null,
+      "description": "Clock output for channel 1; panel section label: CLOCK.",
+      "visual_position_description": "Channel 1 CLOCK group, top-left"
+    },
+    {
+      "source_enum": "OUTPUT_CLK[1]",
+      "source_index": 1,
+      "dissector_port_number": 2,
+      "source_label": null,
+      "description": "Clock output for channel 1; panel section label: CLOCK.",
+      "visual_position_description": "Channel 1 CLOCK group, bottom-left"
+    },
+    {
+      "source_enum": "OUTPUT_CLK[2]",
+      "source_index": 2,
+      "dissector_port_number": 3,
+      "source_label": null,
+      "description": "Clock output for channel 1; panel section label: CLOCK.",
+      "visual_position_description": "Channel 1 CLOCK group, top-right"
+    },
+    {
+      "source_enum": "OUTPUT_CLK[3]",
+      "source_index": 3,
+      "dissector_port_number": 4,
+      "source_label": null,
+      "description": "Clock output for channel 1; panel section label: CLOCK.",
+      "visual_position_description": "Channel 1 CLOCK group, bottom-right"
+    },
+    {
+      "source_enum": "OUTPUT_CLK[4]",
+      "source_index": 4,
+      "dissector_port_number": 5,
+      "source_label": null,
+      "description": "Clock output for channel 2; panel section label: CLOCK.",
+      "visual_position_description": "Channel 2 CLOCK group, top-left"
+    },
+    {
+      "source_enum": "OUTPUT_CLK[5]",
+      "source_index": 5,
+      "dissector_port_number": 6,
+      "source_label": null,
+      "description": "Clock output for channel 2; panel section label: CLOCK.",
+      "visual_position_description": "Channel 2 CLOCK group, bottom-left"
+    },
+    {
+      "source_enum": "OUTPUT_CLK[6]",
+      "source_index": 6,
+      "dissector_port_number": 7,
+      "source_label": null,
+      "description": "Clock output for channel 2; panel section label: CLOCK.",
+      "visual_position_description": "Channel 2 CLOCK group, top-right"
+    },
+    {
+      "source_enum": "OUTPUT_CLK[7]",
+      "source_index": 7,
+      "dissector_port_number": 8,
+      "source_label": null,
+      "description": "Clock output for channel 2; panel section label: CLOCK.",
+      "visual_position_description": "Channel 2 CLOCK group, bottom-right"
+    },
+    {
+      "source_enum": "OUTPUT_CLK[8]",
+      "source_index": 8,
+      "dissector_port_number": 9,
+      "source_label": null,
+      "description": "Clock output for channel 3; panel section label: CLOCK.",
+      "visual_position_description": "Channel 3 CLOCK group, top-left"
+    },
+    {
+      "source_enum": "OUTPUT_CLK[9]",
+      "source_index": 9,
+      "dissector_port_number": 10,
+      "source_label": null,
+      "description": "Clock output for channel 3; panel section label: CLOCK.",
+      "visual_position_description": "Channel 3 CLOCK group, bottom-left"
+    },
+    {
+      "source_enum": "OUTPUT_CLK[10]",
+      "source_index": 10,
+      "dissector_port_number": 11,
+      "source_label": null,
+      "description": "Clock output for channel 3; panel section label: CLOCK.",
+      "visual_position_description": "Channel 3 CLOCK group, top-right"
+    },
+    {
+      "source_enum": "OUTPUT_CLK[11]",
+      "source_index": 11,
+      "dissector_port_number": 12,
+      "source_label": null,
+      "description": "Clock output for channel 3; panel section label: CLOCK.",
+      "visual_position_description": "Channel 3 CLOCK group, bottom-right"
+    },
+    {
+      "source_enum": "OUTPUT_CLK[12]",
+      "source_index": 12,
+      "dissector_port_number": 13,
+      "source_label": null,
+      "description": "Clock output for channel 4; panel section label: CLOCK.",
+      "visual_position_description": "Channel 4 CLOCK group, top-left"
+    },
+    {
+      "source_enum": "OUTPUT_CLK[13]",
+      "source_index": 13,
+      "dissector_port_number": 14,
+      "source_label": null,
+      "description": "Clock output for channel 4; panel section label: CLOCK.",
+      "visual_position_description": "Channel 4 CLOCK group, bottom-left"
+    },
+    {
+      "source_enum": "OUTPUT_CLK[14]",
+      "source_index": 14,
+      "dissector_port_number": 15,
+      "source_label": null,
+      "description": "Clock output for channel 4; panel section label: CLOCK.",
+      "visual_position_description": "Channel 4 CLOCK group, top-right"
+    },
+    {
+      "source_enum": "OUTPUT_CLK[15]",
+      "source_index": 15,
+      "dissector_port_number": 16,
+      "source_label": null,
+      "description": "Clock output for channel 4; panel section label: CLOCK.",
+      "visual_position_description": "Channel 4 CLOCK group, bottom-right"
+    },
+    {
+      "source_enum": "OUTPUT_TRIG[0]",
+      "source_index": 16,
+      "dissector_port_number": 17,
+      "source_label": null,
+      "description": "SYNC trigger output for channel 1; panel section label: SYNC TRIGS.",
+      "visual_position_description": "Channel 1 SYNC TRIGS group, top-left"
+    },
+    {
+      "source_enum": "OUTPUT_TRIG[1]",
+      "source_index": 17,
+      "dissector_port_number": 18,
+      "source_label": null,
+      "description": "SYNC trigger output for channel 1; panel section label: SYNC TRIGS.",
+      "visual_position_description": "Channel 1 SYNC TRIGS group, bottom-left"
+    },
+    {
+      "source_enum": "OUTPUT_TRIG[2]",
+      "source_index": 18,
+      "dissector_port_number": 19,
+      "source_label": null,
+      "description": "SYNC trigger output for channel 1; panel section label: SYNC TRIGS.",
+      "visual_position_description": "Channel 1 SYNC TRIGS group, top-right"
+    },
+    {
+      "source_enum": "OUTPUT_TRIG[3]",
+      "source_index": 19,
+      "dissector_port_number": 20,
+      "source_label": null,
+      "description": "SYNC trigger output for channel 1; panel section label: SYNC TRIGS.",
+      "visual_position_description": "Channel 1 SYNC TRIGS group, bottom-right"
+    },
+    {
+      "source_enum": "OUTPUT_TRIG[4]",
+      "source_index": 20,
+      "dissector_port_number": 21,
+      "source_label": null,
+      "description": "SYNC trigger output for channel 2; panel section label: SYNC TRIGS.",
+      "visual_position_description": "Channel 2 SYNC TRIGS group, top-left"
+    },
+    {
+      "source_enum": "OUTPUT_TRIG[5]",
+      "source_index": 21,
+      "dissector_port_number": 22,
+      "source_label": null,
+      "description": "SYNC trigger output for channel 2; panel section label: SYNC TRIGS.",
+      "visual_position_description": "Channel 2 SYNC TRIGS group, bottom-left"
+    },
+    {
+      "source_enum": "OUTPUT_TRIG[6]",
+      "source_index": 22,
+      "dissector_port_number": 23,
+      "source_label": null,
+      "description": "SYNC trigger output for channel 2; panel section label: SYNC TRIGS.",
+      "visual_position_description": "Channel 2 SYNC TRIGS group, top-right"
+    },
+    {
+      "source_enum": "OUTPUT_TRIG[7]",
+      "source_index": 23,
+      "dissector_port_number": 24,
+      "source_label": null,
+      "description": "SYNC trigger output for channel 2; panel section label: SYNC TRIGS.",
+      "visual_position_description": "Channel 2 SYNC TRIGS group, bottom-right"
+    },
+    {
+      "source_enum": "OUTPUT_TRIG[8]",
+      "source_index": 24,
+      "dissector_port_number": 25,
+      "source_label": null,
+      "description": "SYNC trigger output for channel 3; panel section label: SYNC TRIGS.",
+      "visual_position_description": "Channel 3 SYNC TRIGS group, top-left"
+    },
+    {
+      "source_enum": "OUTPUT_TRIG[9]",
+      "source_index": 25,
+      "dissector_port_number": 26,
+      "source_label": null,
+      "description": "SYNC trigger output for channel 3; panel section label: SYNC TRIGS.",
+      "visual_position_description": "Channel 3 SYNC TRIGS group, bottom-left"
+    },
+    {
+      "source_enum": "OUTPUT_TRIG[10]",
+      "source_index": 26,
+      "dissector_port_number": 27,
+      "source_label": null,
+      "description": "SYNC trigger output for channel 3; panel section label: SYNC TRIGS.",
+      "visual_position_description": "Channel 3 SYNC TRIGS group, top-right"
+    },
+    {
+      "source_enum": "OUTPUT_TRIG[11]",
+      "source_index": 27,
+      "dissector_port_number": 28,
+      "source_label": null,
+      "description": "SYNC trigger output for channel 3; panel section label: SYNC TRIGS.",
+      "visual_position_description": "Channel 3 SYNC TRIGS group, bottom-right"
+    },
+    {
+      "source_enum": "OUTPUT_TRIG[12]",
+      "source_index": 28,
+      "dissector_port_number": 29,
+      "source_label": null,
+      "description": "SYNC trigger output for channel 4; panel section label: SYNC TRIGS.",
+      "visual_position_description": "Channel 4 SYNC TRIGS group, top-left"
+    },
+    {
+      "source_enum": "OUTPUT_TRIG[13]",
+      "source_index": 29,
+      "dissector_port_number": 30,
+      "source_label": null,
+      "description": "SYNC trigger output for channel 4; panel section label: SYNC TRIGS.",
+      "visual_position_description": "Channel 4 SYNC TRIGS group, bottom-left"
+    },
+    {
+      "source_enum": "OUTPUT_TRIG[14]",
+      "source_index": 30,
+      "dissector_port_number": 31,
+      "source_label": null,
+      "description": "SYNC trigger output for channel 4; panel section label: SYNC TRIGS.",
+      "visual_position_description": "Channel 4 SYNC TRIGS group, top-right"
+    },
+    {
+      "source_enum": "OUTPUT_TRIG[15]",
+      "source_index": 31,
+      "dissector_port_number": 32,
+      "source_label": null,
+      "description": "SYNC trigger output for channel 4; panel section label: SYNC TRIGS.",
+      "visual_position_description": "Channel 4 SYNC TRIGS group, bottom-right"
+    },
+    {
+      "source_enum": "OUTPUT_CHAIN",
+      "source_index": 32,
+      "dissector_port_number": 33,
+      "source_label": "Chain Out",
+      "description": "Panel label: Chain Out.",
+      "visual_position_description": "Lower-left panel area; below channel sections"
+    }
+  ]
+}

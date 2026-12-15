@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>4Rounds Port Reference - Cardinal 26.02</title>
+<style>
+body{font:15px/1.5 system-ui,sans-serif;max-width:1100px;margin:2rem auto;padding:0 1rem;color:#202124}
+table{border-collapse:collapse;width:100%;margin:1rem 0 2rem;font-size:13px}
+th,td{border:1px solid #bbb;padding:.4rem;text-align:left;vertical-align:top}
+th{background:#eee} img{max-width:100%;height:auto;border:1px solid #999}
+.note{background:#f2f4f7;padding:.8rem}
+.panel{position:relative}
+.panel img{display:block;width:100%;border:0}
+.port{position:absolute;width:7.4%;aspect-ratio:1;transform:translate(-50%,-50%);border:2px solid transparent;border-radius:50%;background:none;padding:0;cursor:pointer}
+.port.input{--c:#00e5ff}
+.port.output{--c:#ffb347}
+.port span{position:absolute;left:50%;bottom:calc(100% + 6px);transform:translateX(-50%);white-space:nowrap;background:#000;color:#fff;border:1px solid var(--c);border-radius:4px;padding:3px 8px;font:600 14px/1.3 system-ui,sans-serif;pointer-events:none;visibility:hidden}
+.port:hover,.port:focus{border-color:var(--c);box-shadow:0 0 0 2px #000;outline:none;z-index:2}
+.port:hover span,.port:focus span{visibility:visible}
+</style></head><body>
+<h1>4Rounds port reference</h1>
+<p>Cardinal 26.02 · Stoermelder PackOne · model <code>FourRounds</code></p>
+<p>Source revision: <code>851efdf426b36a77c5099a8286a6e58f46b9d20c</code></p>
+<p><a href="https://github.com/stoermelder/vcvrack-packone/blob/851efdf426b36a77c5099a8286a6e58f46b9d20c/src/FourRounds.cpp">Pinned source file: FourRounds.cpp</a></p>
+<div class="note">Canonical port identity uses source indices, source identifiers, and official source labels. Source indices are zero-based; Dissector port numbers are one-based (source index + 1). Widget coordinates are kept separately as optional metadata and are not used to identify ports.</div>
+<h2>Operating-mode visual references</h2>
+<p>All screenshots are from Cardinal 26.02. Image dimensions and scaling are not part of port identity.</p>
+<h3>CV / Audio</h3><p>Green LED indicators.</p>
+<div class="panel" style="max-width:716px"><img src="references/fourrounds-panel-cardinal-26.02.png" alt="4Rounds CV / Audio mode">
+<button type="button" class="port input" style="left:58.520%;top:14.128%" aria-label="Input 1"><span aria-hidden="true">Input 1</span></button>
+<button type="button" class="port input" style="left:74.302%;top:19.205%" aria-label="Input 2"><span aria-hidden="true">Input 2</span></button>
+<button type="button" class="port input" style="left:86.313%;top:28.698%" aria-label="Input 3"><span aria-hidden="true">Input 3</span></button>
+<button type="button" class="port input" style="left:92.737%;top:41.170%" aria-label="Input 4"><span aria-hidden="true">Input 4</span></button>
+<button type="button" class="port input" style="left:92.737%;top:54.525%" aria-label="Input 5"><span aria-hidden="true">Input 5</span></button>
+<button type="button" class="port input" style="left:86.313%;top:66.998%" aria-label="Input 6"><span aria-hidden="true">Input 6</span></button>
+<button type="button" class="port input" style="left:74.302%;top:76.490%" aria-label="Input 7"><span aria-hidden="true">Input 7</span></button>
+<button type="button" class="port input" style="left:58.520%;top:81.567%" aria-label="Input 8"><span aria-hidden="true">Input 8</span></button>
+<button type="button" class="port input" style="left:41.480%;top:81.567%" aria-label="Input 9"><span aria-hidden="true">Input 9</span></button>
+<button type="button" class="port input" style="left:25.838%;top:76.490%" aria-label="Input 10"><span aria-hidden="true">Input 10</span></button>
+<button type="button" class="port input" style="left:13.827%;top:66.998%" aria-label="Input 11"><span aria-hidden="true">Input 11</span></button>
+<button type="button" class="port input" style="left:7.263%;top:54.525%" aria-label="Input 12"><span aria-hidden="true">Input 12</span></button>
+<button type="button" class="port input" style="left:7.263%;top:41.170%" aria-label="Input 13"><span aria-hidden="true">Input 13</span></button>
+<button type="button" class="port input" style="left:13.827%;top:28.698%" aria-label="Input 14"><span aria-hidden="true">Input 14</span></button>
+<button type="button" class="port input" style="left:25.838%;top:19.205%" aria-label="Input 15"><span aria-hidden="true">Input 15</span></button>
+<button type="button" class="port input" style="left:41.480%;top:14.128%" aria-label="Input 16"><span aria-hidden="true">Input 16</span></button>
+<button type="button" class="port input" style="left:7.821%;top:86.424%" aria-label="Input 17"><span aria-hidden="true">Input 17</span></button>
+<button type="button" class="port input" style="left:92.318%;top:86.424%" aria-label="Input 18"><span aria-hidden="true">Input 18</span></button>
+<button type="button" class="port output" style="left:62.291%;top:24.283%" aria-label="Output 1"><span aria-hidden="true">Output 1</span></button>
+<button type="button" class="port output" style="left:79.749%;top:38.079%" aria-label="Output 2"><span aria-hidden="true">Output 2</span></button>
+<button type="button" class="port output" style="left:79.749%;top:57.506%" aria-label="Output 3"><span aria-hidden="true">Output 3</span></button>
+<button type="button" class="port output" style="left:62.291%;top:71.302%" aria-label="Output 4"><span aria-hidden="true">Output 4</span></button>
+<button type="button" class="port output" style="left:37.709%;top:71.302%" aria-label="Output 5"><span aria-hidden="true">Output 5</span></button>
+<button type="button" class="port output" style="left:20.251%;top:57.506%" aria-label="Output 6"><span aria-hidden="true">Output 6</span></button>
+<button type="button" class="port output" style="left:20.251%;top:38.079%" aria-label="Output 7"><span aria-hidden="true">Output 7</span></button>
+<button type="button" class="port output" style="left:37.709%;top:24.283%" aria-label="Output 8"><span aria-hidden="true">Output 8</span></button>
+<button type="button" class="port output" style="left:64.525%;top:36.424%" aria-label="Output 9"><span aria-hidden="true">Output 9</span></button>
+<button type="button" class="port output" style="left:64.385%;top:59.161%" aria-label="Output 10"><span aria-hidden="true">Output 10</span></button>
+<button type="button" class="port output" style="left:35.615%;top:59.161%" aria-label="Output 11"><span aria-hidden="true">Output 11</span></button>
+<button type="button" class="port output" style="left:35.615%;top:36.424%" aria-label="Output 12"><span aria-hidden="true">Output 12</span></button>
+<button type="button" class="port output" style="left:59.358%;top:47.792%" aria-label="Output 13"><span aria-hidden="true">Output 13</span></button>
+<button type="button" class="port output" style="left:40.642%;top:47.792%" aria-label="Output 14"><span aria-hidden="true">Output 14</span></button>
+<button type="button" class="port output" style="left:50.000%;top:38.962%" aria-label="Output 15"><span aria-hidden="true">Output 15</span></button></div>
+<h3>Quantum</h3><p>White LED indicators. This was the mode used in CB-001.</p>
+<div class="panel" style="max-width:720px"><img src="references/fourrounds-panel-quantum-mode-cardinal-26.02.png" alt="4Rounds Quantum mode">
+<button type="button" class="port input" style="left:58.472%;top:14.301%" aria-label="Input 1"><span aria-hidden="true">Input 1</span></button>
+<button type="button" class="port input" style="left:74.167%;top:19.362%" aria-label="Input 2"><span aria-hidden="true">Input 2</span></button>
+<button type="button" class="port input" style="left:86.111%;top:28.823%" aria-label="Input 3"><span aria-hidden="true">Input 3</span></button>
+<button type="button" class="port input" style="left:92.500%;top:41.254%" aria-label="Input 4"><span aria-hidden="true">Input 4</span></button>
+<button type="button" class="port input" style="left:92.500%;top:54.565%" aria-label="Input 5"><span aria-hidden="true">Input 5</span></button>
+<button type="button" class="port input" style="left:86.111%;top:66.997%" aria-label="Input 6"><span aria-hidden="true">Input 6</span></button>
+<button type="button" class="port input" style="left:74.167%;top:76.458%" aria-label="Input 7"><span aria-hidden="true">Input 7</span></button>
+<button type="button" class="port input" style="left:58.472%;top:81.518%" aria-label="Input 8"><span aria-hidden="true">Input 8</span></button>
+<button type="button" class="port input" style="left:41.528%;top:81.518%" aria-label="Input 9"><span aria-hidden="true">Input 9</span></button>
+<button type="button" class="port input" style="left:25.972%;top:76.458%" aria-label="Input 10"><span aria-hidden="true">Input 10</span></button>
+<button type="button" class="port input" style="left:14.028%;top:66.997%" aria-label="Input 11"><span aria-hidden="true">Input 11</span></button>
+<button type="button" class="port input" style="left:7.500%;top:54.565%" aria-label="Input 12"><span aria-hidden="true">Input 12</span></button>
+<button type="button" class="port input" style="left:7.500%;top:41.254%" aria-label="Input 13"><span aria-hidden="true">Input 13</span></button>
+<button type="button" class="port input" style="left:14.028%;top:28.823%" aria-label="Input 14"><span aria-hidden="true">Input 14</span></button>
+<button type="button" class="port input" style="left:25.972%;top:19.362%" aria-label="Input 15"><span aria-hidden="true">Input 15</span></button>
+<button type="button" class="port input" style="left:41.528%;top:14.301%" aria-label="Input 16"><span aria-hidden="true">Input 16</span></button>
+<button type="button" class="port input" style="left:8.056%;top:86.359%" aria-label="Input 17"><span aria-hidden="true">Input 17</span></button>
+<button type="button" class="port input" style="left:92.083%;top:86.359%" aria-label="Input 18"><span aria-hidden="true">Input 18</span></button>
+<button type="button" class="port output" style="left:62.222%;top:24.422%" aria-label="Output 1"><span aria-hidden="true">Output 1</span></button>
+<button type="button" class="port output" style="left:79.583%;top:38.174%" aria-label="Output 2"><span aria-hidden="true">Output 2</span></button>
+<button type="button" class="port output" style="left:79.583%;top:57.536%" aria-label="Output 3"><span aria-hidden="true">Output 3</span></button>
+<button type="button" class="port output" style="left:62.222%;top:71.287%" aria-label="Output 4"><span aria-hidden="true">Output 4</span></button>
+<button type="button" class="port output" style="left:37.778%;top:71.287%" aria-label="Output 5"><span aria-hidden="true">Output 5</span></button>
+<button type="button" class="port output" style="left:20.417%;top:57.536%" aria-label="Output 6"><span aria-hidden="true">Output 6</span></button>
+<button type="button" class="port output" style="left:20.417%;top:38.174%" aria-label="Output 7"><span aria-hidden="true">Output 7</span></button>
+<button type="button" class="port output" style="left:37.778%;top:24.422%" aria-label="Output 8"><span aria-hidden="true">Output 8</span></button>
+<button type="button" class="port output" style="left:64.444%;top:36.524%" aria-label="Output 9"><span aria-hidden="true">Output 9</span></button>
+<button type="button" class="port output" style="left:64.306%;top:59.186%" aria-label="Output 10"><span aria-hidden="true">Output 10</span></button>
+<button type="button" class="port output" style="left:35.694%;top:59.186%" aria-label="Output 11"><span aria-hidden="true">Output 11</span></button>
+<button type="button" class="port output" style="left:35.694%;top:36.524%" aria-label="Output 12"><span aria-hidden="true">Output 12</span></button>
+<button type="button" class="port output" style="left:59.306%;top:47.855%" aria-label="Output 13"><span aria-hidden="true">Output 13</span></button>
+<button type="button" class="port output" style="left:40.694%;top:47.855%" aria-label="Output 14"><span aria-hidden="true">Output 14</span></button>
+<button type="button" class="port output" style="left:50.000%;top:39.054%" aria-label="Output 15"><span aria-hidden="true">Output 15</span></button></div>
+<h3>Sample and Hold</h3><p>Green LED indicators, visually matching CV / Audio.</p>
+<div class="panel" style="max-width:720px"><img src="references/fourrounds-panel-sample-and-hold-mode-cardinal-26.02.png" alt="4Rounds Sample and Hold mode">
+<button type="button" class="port input" style="left:58.472%;top:14.333%" aria-label="Input 1"><span aria-hidden="true">Input 1</span></button>
+<button type="button" class="port input" style="left:74.167%;top:19.365%" aria-label="Input 2"><span aria-hidden="true">Input 2</span></button>
+<button type="button" class="port input" style="left:86.111%;top:28.775%" aria-label="Input 3"><span aria-hidden="true">Input 3</span></button>
+<button type="button" class="port input" style="left:92.500%;top:41.138%" aria-label="Input 4"><span aria-hidden="true">Input 4</span></button>
+<button type="button" class="port input" style="left:92.500%;top:54.376%" aria-label="Input 5"><span aria-hidden="true">Input 5</span></button>
+<button type="button" class="port input" style="left:86.111%;top:66.740%" aria-label="Input 6"><span aria-hidden="true">Input 6</span></button>
+<button type="button" class="port input" style="left:74.167%;top:76.149%" aria-label="Input 7"><span aria-hidden="true">Input 7</span></button>
+<button type="button" class="port input" style="left:58.472%;top:81.182%" aria-label="Input 8"><span aria-hidden="true">Input 8</span></button>
+<button type="button" class="port input" style="left:41.528%;top:81.182%" aria-label="Input 9"><span aria-hidden="true">Input 9</span></button>
+<button type="button" class="port input" style="left:25.972%;top:76.149%" aria-label="Input 10"><span aria-hidden="true">Input 10</span></button>
+<button type="button" class="port input" style="left:14.028%;top:66.740%" aria-label="Input 11"><span aria-hidden="true">Input 11</span></button>
+<button type="button" class="port input" style="left:7.500%;top:54.376%" aria-label="Input 12"><span aria-hidden="true">Input 12</span></button>
+<button type="button" class="port input" style="left:7.500%;top:41.138%" aria-label="Input 13"><span aria-hidden="true">Input 13</span></button>
+<button type="button" class="port input" style="left:14.028%;top:28.775%" aria-label="Input 14"><span aria-hidden="true">Input 14</span></button>
+<button type="button" class="port input" style="left:25.972%;top:19.365%" aria-label="Input 15"><span aria-hidden="true">Input 15</span></button>
+<button type="button" class="port input" style="left:41.528%;top:14.333%" aria-label="Input 16"><span aria-hidden="true">Input 16</span></button>
+<button type="button" class="port input" style="left:8.056%;top:85.996%" aria-label="Input 17"><span aria-hidden="true">Input 17</span></button>
+<button type="button" class="port input" style="left:92.083%;top:85.996%" aria-label="Input 18"><span aria-hidden="true">Input 18</span></button>
+<button type="button" class="port output" style="left:62.222%;top:24.398%" aria-label="Output 1"><span aria-hidden="true">Output 1</span></button>
+<button type="button" class="port output" style="left:79.583%;top:38.074%" aria-label="Output 2"><span aria-hidden="true">Output 2</span></button>
+<button type="button" class="port output" style="left:79.583%;top:57.330%" aria-label="Output 3"><span aria-hidden="true">Output 3</span></button>
+<button type="button" class="port output" style="left:62.222%;top:71.007%" aria-label="Output 4"><span aria-hidden="true">Output 4</span></button>
+<button type="button" class="port output" style="left:37.778%;top:71.007%" aria-label="Output 5"><span aria-hidden="true">Output 5</span></button>
+<button type="button" class="port output" style="left:20.417%;top:57.330%" aria-label="Output 6"><span aria-hidden="true">Output 6</span></button>
+<button type="button" class="port output" style="left:20.417%;top:38.074%" aria-label="Output 7"><span aria-hidden="true">Output 7</span></button>
+<button type="button" class="port output" style="left:37.778%;top:24.398%" aria-label="Output 8"><span aria-hidden="true">Output 8</span></button>
+<button type="button" class="port output" style="left:64.444%;top:36.433%" aria-label="Output 9"><span aria-hidden="true">Output 9</span></button>
+<button type="button" class="port output" style="left:64.306%;top:58.972%" aria-label="Output 10"><span aria-hidden="true">Output 10</span></button>
+<button type="button" class="port output" style="left:35.694%;top:58.972%" aria-label="Output 11"><span aria-hidden="true">Output 11</span></button>
+<button type="button" class="port output" style="left:35.694%;top:36.433%" aria-label="Output 12"><span aria-hidden="true">Output 12</span></button>
+<button type="button" class="port output" style="left:59.306%;top:47.702%" aria-label="Output 13"><span aria-hidden="true">Output 13</span></button>
+<button type="button" class="port output" style="left:40.694%;top:47.702%" aria-label="Output 14"><span aria-hidden="true">Output 14</span></button>
+<button type="button" class="port output" style="left:50.000%;top:38.950%" aria-label="Output 15"><span aria-hidden="true">Output 15</span></button></div>
+<h2>Inputs (18)</h2>
+<table><thead><tr><th>Source index</th><th>Dissector #</th><th>Source identifier</th><th>Official source label</th><th>Source description</th></tr></thead><tbody><tr><td>0</td><td>1</td><td><code>ROUND1_INPUT[0]</code></td><td>Contest</td><td></td></tr>
+<tr><td>1</td><td>2</td><td><code>ROUND1_INPUT[1]</code></td><td>Contest</td><td></td></tr>
+<tr><td>2</td><td>3</td><td><code>ROUND1_INPUT[2]</code></td><td>Contest</td><td></td></tr>
+<tr><td>3</td><td>4</td><td><code>ROUND1_INPUT[3]</code></td><td>Contest</td><td></td></tr>
+<tr><td>4</td><td>5</td><td><code>ROUND1_INPUT[4]</code></td><td>Contest</td><td></td></tr>
+<tr><td>5</td><td>6</td><td><code>ROUND1_INPUT[5]</code></td><td>Contest</td><td></td></tr>
+<tr><td>6</td><td>7</td><td><code>ROUND1_INPUT[6]</code></td><td>Contest</td><td></td></tr>
+<tr><td>7</td><td>8</td><td><code>ROUND1_INPUT[7]</code></td><td>Contest</td><td></td></tr>
+<tr><td>8</td><td>9</td><td><code>ROUND1_INPUT[8]</code></td><td>Contest</td><td></td></tr>
+<tr><td>9</td><td>10</td><td><code>ROUND1_INPUT[9]</code></td><td>Contest</td><td></td></tr>
+<tr><td>10</td><td>11</td><td><code>ROUND1_INPUT[10]</code></td><td>Contest</td><td></td></tr>
+<tr><td>11</td><td>12</td><td><code>ROUND1_INPUT[11]</code></td><td>Contest</td><td></td></tr>
+<tr><td>12</td><td>13</td><td><code>ROUND1_INPUT[12]</code></td><td>Contest</td><td></td></tr>
+<tr><td>13</td><td>14</td><td><code>ROUND1_INPUT[13]</code></td><td>Contest</td><td></td></tr>
+<tr><td>14</td><td>15</td><td><code>ROUND1_INPUT[14]</code></td><td>Contest</td><td></td></tr>
+<tr><td>15</td><td>16</td><td><code>ROUND1_INPUT[15]</code></td><td>Contest</td><td></td></tr>
+<tr><td>16</td><td>17</td><td><code>TRIG_INPUT</code></td><td>Contest trigger</td><td></td></tr>
+<tr><td>17</td><td>18</td><td><code>INV_INPUT</code></td><td>Invert trigger</td><td></td></tr></tbody></table>
+<h2>Outputs (15)</h2>
+<table><thead><tr><th>Source index</th><th>Dissector #</th><th>Source identifier</th><th>Official source label</th><th>Source description</th></tr></thead><tbody><tr><td>0</td><td>1</td><td><code>ROUND2_OUTPUT[0]</code></td><td>Round 1 winner</td><td>The "winner" of the two contestants.</td></tr>
+<tr><td>1</td><td>2</td><td><code>ROUND2_OUTPUT[1]</code></td><td>Round 1 winner</td><td>The "winner" of the two contestants.</td></tr>
+<tr><td>2</td><td>3</td><td><code>ROUND2_OUTPUT[2]</code></td><td>Round 1 winner</td><td>The "winner" of the two contestants.</td></tr>
+<tr><td>3</td><td>4</td><td><code>ROUND2_OUTPUT[3]</code></td><td>Round 1 winner</td><td>The "winner" of the two contestants.</td></tr>
+<tr><td>4</td><td>5</td><td><code>ROUND2_OUTPUT[4]</code></td><td>Round 1 winner</td><td>The "winner" of the two contestants.</td></tr>
+<tr><td>5</td><td>6</td><td><code>ROUND2_OUTPUT[5]</code></td><td>Round 1 winner</td><td>The "winner" of the two contestants.</td></tr>
+<tr><td>6</td><td>7</td><td><code>ROUND2_OUTPUT[6]</code></td><td>Round 1 winner</td><td>The "winner" of the two contestants.</td></tr>
+<tr><td>7</td><td>8</td><td><code>ROUND2_OUTPUT[7]</code></td><td>Round 1 winner</td><td>The "winner" of the two contestants.</td></tr>
+<tr><td>8</td><td>9</td><td><code>ROUND3_OUTPUT[0]</code></td><td>Round 2 winner</td><td>The "winner" of the two contestants of round 1.</td></tr>
+<tr><td>9</td><td>10</td><td><code>ROUND3_OUTPUT[1]</code></td><td>Round 2 winner</td><td>The "winner" of the two contestants of round 1.</td></tr>
+<tr><td>10</td><td>11</td><td><code>ROUND3_OUTPUT[2]</code></td><td>Round 2 winner</td><td>The "winner" of the two contestants of round 1.</td></tr>
+<tr><td>11</td><td>12</td><td><code>ROUND3_OUTPUT[3]</code></td><td>Round 2 winner</td><td>The "winner" of the two contestants of round 1.</td></tr>
+<tr><td>12</td><td>13</td><td><code>ROUND4_OUTPUT[0]</code></td><td>Round 3 winner</td><td>The "winner" of the two contestants of round 2.</td></tr>
+<tr><td>13</td><td>14</td><td><code>ROUND4_OUTPUT[1]</code></td><td>Round 3 winner</td><td>The "winner" of the two contestants of round 2.</td></tr>
+<tr><td>14</td><td>15</td><td><code>WINNER_OUTPUT</code></td><td>Contest champion</td><td>The "winner" of the two contestants of round 3.</td></tr></tbody></table>
+<h2>Non-port controls</h2>
+<ul><li><code>TRIG_PARAM</code> — New contest trigger (button)</li><li><code>INV_PARAM</code> — Invert state trigger (button)</li></ul>
+<h2>Registry structure</h2>
+<ul><li><code>fourrounds-input-output-naming.json</code> contains canonical port identity.</li><li><code>references/</code> contains screenshots and mode metadata.</li><li><code>source_metadata/fourrounds-widget-coordinates.json</code> retains source widget coordinates as optional metadata only.</li></ul>
+</body></html>

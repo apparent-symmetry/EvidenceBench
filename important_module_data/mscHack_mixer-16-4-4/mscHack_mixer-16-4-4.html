@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>mscHack 16 Channel Mixer - Port Reference</title>
+<style>
+:root { color-scheme: light dark; font-family: Segoe UI, Arial, sans-serif; }
+body { margin: 0; padding: 24px; line-height: 1.45; }
+main { max-width: 1500px; margin: auto; }
+h1,h2 { line-height: 1.2; }
+.note { padding: 12px 16px; border-left: 4px solid #7186a5; background: rgba(120,140,170,.12); }
+img { display:block; width:100%; height:auto; border:1px solid #888; margin:18px 0 28px; }
+table { width:100%; border-collapse:collapse; margin: 12px 0 28px; font-size:14px; }
+th,td { border:1px solid #8888; padding:7px 9px; text-align:left; }
+th { position:sticky; top:0; background:#526174; color:white; }
+tr:nth-child(even) { background:rgba(120,140,170,.10); }
+code { overflow-wrap:anywhere; }
+small { color: #888; }
+.panel{position:relative}
+.panel img{display:block;width:100%;border:0}
+.port{position:absolute;width:2.5%;aspect-ratio:1;transform:translate(-50%,-50%);border:2px solid transparent;border-radius:50%;background:none;padding:0;cursor:pointer}
+.port.input{--c:#4de8ff}
+.port.output{--c:#ffb347}
+.port span{position:absolute;left:50%;bottom:calc(100% + 6px);transform:translateX(-50%);white-space:nowrap;background:#000;color:#fff;border:1px solid var(--c);border-radius:4px;padding:3px 8px;font:600 14px/1.3 system-ui,sans-serif;pointer-events:none;visibility:hidden}
+.port:hover,.port:focus{border-color:var(--c);outline:none;z-index:2}
+.port:hover span,.port:focus span{visibility:visible}
+</style>
+</head>
+<body><main>
+<h1>mscHack 16 Channel Mixer</h1>
+<p>Cardinal 26.02 port reference. Source model identifier: <code>Mix_16_4_4</code>.</p>
+<div class="note">
+<strong>Numbering:</strong> Source port indices are zero-based. Dissector port numbers are one-based.
+The conversion is <code>Dissector number = source index + 1</code>.
+The hidden Group input slots are real instantiated ports whose panel widgets are hidden.
+</div>
+<h2>Panel reference</h2>
+<div class="panel" style="max-width:1616px"><img src="references/mscHack_mixer-16-4-4-panel.png" alt="Full-panel screenshot of the mscHack 16 Channel Mixer">
+<button type="button" class="port input" style="left:9.045%;top:8.257%" aria-label="Input 1"><span aria-hidden="true">Input 1</span></button>
+<button type="button" class="port input" style="left:12.431%;top:8.257%" aria-label="Input 2"><span aria-hidden="true">Input 2</span></button>
+<button type="button" class="port input" style="left:15.817%;top:8.257%" aria-label="Input 3"><span aria-hidden="true">Input 3</span></button>
+<button type="button" class="port input" style="left:19.203%;top:8.257%" aria-label="Input 4"><span aria-hidden="true">Input 4</span></button>
+<button type="button" class="port input" style="left:22.589%;top:8.257%" aria-label="Input 5"><span aria-hidden="true">Input 5</span></button>
+<button type="button" class="port input" style="left:25.975%;top:8.257%" aria-label="Input 6"><span aria-hidden="true">Input 6</span></button>
+<button type="button" class="port input" style="left:29.361%;top:8.257%" aria-label="Input 7"><span aria-hidden="true">Input 7</span></button>
+<button type="button" class="port input" style="left:32.747%;top:8.257%" aria-label="Input 8"><span aria-hidden="true">Input 8</span></button>
+<button type="button" class="port input" style="left:36.133%;top:8.257%" aria-label="Input 9"><span aria-hidden="true">Input 9</span></button>
+<button type="button" class="port input" style="left:39.519%;top:8.257%" aria-label="Input 10"><span aria-hidden="true">Input 10</span></button>
+<button type="button" class="port input" style="left:42.905%;top:8.257%" aria-label="Input 11"><span aria-hidden="true">Input 11</span></button>
+<button type="button" class="port input" style="left:46.291%;top:8.257%" aria-label="Input 12"><span aria-hidden="true">Input 12</span></button>
+<button type="button" class="port input" style="left:49.677%;top:8.257%" aria-label="Input 13"><span aria-hidden="true">Input 13</span></button>
+<button type="button" class="port input" style="left:53.063%;top:8.257%" aria-label="Input 14"><span aria-hidden="true">Input 14</span></button>
+<button type="button" class="port input" style="left:56.449%;top:8.257%" aria-label="Input 15"><span aria-hidden="true">Input 15</span></button>
+<button type="button" class="port input" style="left:59.835%;top:8.257%" aria-label="Input 16"><span aria-hidden="true">Input 16</span></button>
+<button type="button" class="port input" style="left:76.717%;top:8.257%" aria-label="Input 21"><span aria-hidden="true">Input 21</span></button>
+<button type="button" class="port input" style="left:80.082%;top:8.257%" aria-label="Input 22"><span aria-hidden="true">Input 22</span></button>
+<button type="button" class="port input" style="left:83.516%;top:8.257%" aria-label="Input 23"><span aria-hidden="true">Input 23</span></button>
+<button type="button" class="port input" style="left:86.882%;top:8.257%" aria-label="Input 24"><span aria-hidden="true">Input 24</span></button>
+<button type="button" class="port input" style="left:9.045%;top:14.208%" aria-label="Input 25"><span aria-hidden="true">Input 25</span></button>
+<button type="button" class="port input" style="left:12.431%;top:14.208%" aria-label="Input 26"><span aria-hidden="true">Input 26</span></button>
+<button type="button" class="port input" style="left:15.817%;top:14.208%" aria-label="Input 27"><span aria-hidden="true">Input 27</span></button>
+<button type="button" class="port input" style="left:19.203%;top:14.208%" aria-label="Input 28"><span aria-hidden="true">Input 28</span></button>
+<button type="button" class="port input" style="left:22.589%;top:14.208%" aria-label="Input 29"><span aria-hidden="true">Input 29</span></button>
+<button type="button" class="port input" style="left:25.975%;top:14.208%" aria-label="Input 30"><span aria-hidden="true">Input 30</span></button>
+<button type="button" class="port input" style="left:29.361%;top:14.208%" aria-label="Input 31"><span aria-hidden="true">Input 31</span></button>
+<button type="button" class="port input" style="left:32.747%;top:14.208%" aria-label="Input 32"><span aria-hidden="true">Input 32</span></button>
+<button type="button" class="port input" style="left:36.133%;top:14.208%" aria-label="Input 33"><span aria-hidden="true">Input 33</span></button>
+<button type="button" class="port input" style="left:39.519%;top:14.208%" aria-label="Input 34"><span aria-hidden="true">Input 34</span></button>
+<button type="button" class="port input" style="left:42.905%;top:14.208%" aria-label="Input 35"><span aria-hidden="true">Input 35</span></button>
+<button type="button" class="port input" style="left:46.291%;top:14.208%" aria-label="Input 36"><span aria-hidden="true">Input 36</span></button>
+<button type="button" class="port input" style="left:49.677%;top:14.208%" aria-label="Input 37"><span aria-hidden="true">Input 37</span></button>
+<button type="button" class="port input" style="left:53.063%;top:14.208%" aria-label="Input 38"><span aria-hidden="true">Input 38</span></button>
+<button type="button" class="port input" style="left:56.449%;top:14.208%" aria-label="Input 39"><span aria-hidden="true">Input 39</span></button>
+<button type="button" class="port input" style="left:59.835%;top:14.208%" aria-label="Input 40"><span aria-hidden="true">Input 40</span></button>
+<button type="button" class="port input" style="left:76.717%;top:14.208%" aria-label="Input 45"><span aria-hidden="true">Input 45</span></button>
+<button type="button" class="port input" style="left:80.082%;top:14.208%" aria-label="Input 46"><span aria-hidden="true">Input 46</span></button>
+<button type="button" class="port input" style="left:83.516%;top:14.208%" aria-label="Input 47"><span aria-hidden="true">Input 47</span></button>
+<button type="button" class="port input" style="left:86.882%;top:14.208%" aria-label="Input 48"><span aria-hidden="true">Input 48</span></button>
+<button type="button" class="port input" style="left:9.045%;top:53.552%" aria-label="Input 49"><span aria-hidden="true">Input 49</span></button>
+<button type="button" class="port input" style="left:12.431%;top:53.552%" aria-label="Input 50"><span aria-hidden="true">Input 50</span></button>
+<button type="button" class="port input" style="left:15.817%;top:53.552%" aria-label="Input 51"><span aria-hidden="true">Input 51</span></button>
+<button type="button" class="port input" style="left:19.203%;top:53.552%" aria-label="Input 52"><span aria-hidden="true">Input 52</span></button>
+<button type="button" class="port input" style="left:22.589%;top:53.552%" aria-label="Input 53"><span aria-hidden="true">Input 53</span></button>
+<button type="button" class="port input" style="left:25.975%;top:53.552%" aria-label="Input 54"><span aria-hidden="true">Input 54</span></button>
+<button type="button" class="port input" style="left:29.361%;top:53.552%" aria-label="Input 55"><span aria-hidden="true">Input 55</span></button>
+<button type="button" class="port input" style="left:32.747%;top:53.552%" aria-label="Input 56"><span aria-hidden="true">Input 56</span></button>
+<button type="button" class="port input" style="left:36.133%;top:53.552%" aria-label="Input 57"><span aria-hidden="true">Input 57</span></button>
+<button type="button" class="port input" style="left:39.519%;top:53.552%" aria-label="Input 58"><span aria-hidden="true">Input 58</span></button>
+<button type="button" class="port input" style="left:42.905%;top:53.552%" aria-label="Input 59"><span aria-hidden="true">Input 59</span></button>
+<button type="button" class="port input" style="left:46.291%;top:53.552%" aria-label="Input 60"><span aria-hidden="true">Input 60</span></button>
+<button type="button" class="port input" style="left:49.677%;top:53.552%" aria-label="Input 61"><span aria-hidden="true">Input 61</span></button>
+<button type="button" class="port input" style="left:53.063%;top:53.552%" aria-label="Input 62"><span aria-hidden="true">Input 62</span></button>
+<button type="button" class="port input" style="left:56.449%;top:53.552%" aria-label="Input 63"><span aria-hidden="true">Input 63</span></button>
+<button type="button" class="port input" style="left:59.835%;top:53.552%" aria-label="Input 64"><span aria-hidden="true">Input 64</span></button>
+<button type="button" class="port input" style="left:9.045%;top:60.109%" aria-label="Input 65"><span aria-hidden="true">Input 65</span></button>
+<button type="button" class="port input" style="left:12.431%;top:60.109%" aria-label="Input 66"><span aria-hidden="true">Input 66</span></button>
+<button type="button" class="port input" style="left:15.817%;top:60.109%" aria-label="Input 67"><span aria-hidden="true">Input 67</span></button>
+<button type="button" class="port input" style="left:19.203%;top:60.109%" aria-label="Input 68"><span aria-hidden="true">Input 68</span></button>
+<button type="button" class="port input" style="left:22.589%;top:60.109%" aria-label="Input 69"><span aria-hidden="true">Input 69</span></button>
+<button type="button" class="port input" style="left:25.975%;top:60.109%" aria-label="Input 70"><span aria-hidden="true">Input 70</span></button>
+<button type="button" class="port input" style="left:29.361%;top:60.109%" aria-label="Input 71"><span aria-hidden="true">Input 71</span></button>
+<button type="button" class="port input" style="left:32.747%;top:60.109%" aria-label="Input 72"><span aria-hidden="true">Input 72</span></button>
+<button type="button" class="port input" style="left:36.133%;top:60.109%" aria-label="Input 73"><span aria-hidden="true">Input 73</span></button>
+<button type="button" class="port input" style="left:39.519%;top:60.109%" aria-label="Input 74"><span aria-hidden="true">Input 74</span></button>
+<button type="button" class="port input" style="left:42.905%;top:60.109%" aria-label="Input 75"><span aria-hidden="true">Input 75</span></button>
+<button type="button" class="port input" style="left:46.291%;top:60.109%" aria-label="Input 76"><span aria-hidden="true">Input 76</span></button>
+<button type="button" class="port input" style="left:49.677%;top:60.109%" aria-label="Input 77"><span aria-hidden="true">Input 77</span></button>
+<button type="button" class="port input" style="left:53.063%;top:60.109%" aria-label="Input 78"><span aria-hidden="true">Input 78</span></button>
+<button type="button" class="port input" style="left:56.449%;top:60.109%" aria-label="Input 79"><span aria-hidden="true">Input 79</span></button>
+<button type="button" class="port input" style="left:59.835%;top:60.109%" aria-label="Input 80"><span aria-hidden="true">Input 80</span></button>
+<button type="button" class="port input" style="left:97.940%;top:55.737%" aria-label="Input 81"><span aria-hidden="true">Input 81</span></button>
+<button type="button" class="port input" style="left:97.940%;top:62.659%" aria-label="Input 82"><span aria-hidden="true">Input 82</span></button>
+<button type="button" class="port output" style="left:95.398%;top:85.853%" aria-label="Output 1"><span aria-hidden="true">Output 1</span></button>
+<button type="button" class="port output" style="left:95.398%;top:92.410%" aria-label="Output 2"><span aria-hidden="true">Output 2</span></button>
+<button type="button" class="port output" style="left:63.187%;top:53.552%" aria-label="Output 3"><span aria-hidden="true">Output 3</span></button>
+<button type="button" class="port output" style="left:66.552%;top:53.552%" aria-label="Output 4"><span aria-hidden="true">Output 4</span></button>
+<button type="button" class="port output" style="left:69.918%;top:53.552%" aria-label="Output 5"><span aria-hidden="true">Output 5</span></button>
+<button type="button" class="port output" style="left:73.352%;top:53.552%" aria-label="Output 6"><span aria-hidden="true">Output 6</span></button>
+<button type="button" class="port output" style="left:63.187%;top:60.109%" aria-label="Output 7"><span aria-hidden="true">Output 7</span></button>
+<button type="button" class="port output" style="left:66.552%;top:60.109%" aria-label="Output 8"><span aria-hidden="true">Output 8</span></button>
+<button type="button" class="port output" style="left:69.918%;top:60.109%" aria-label="Output 9"><span aria-hidden="true">Output 9</span></button>
+<button type="button" class="port output" style="left:73.352%;top:60.109%" aria-label="Output 10"><span aria-hidden="true">Output 10</span></button>
+<button type="button" class="port output" style="left:76.717%;top:25.258%" aria-label="Output 11"><span aria-hidden="true">Output 11</span></button>
+<button type="button" class="port output" style="left:80.082%;top:25.258%" aria-label="Output 12"><span aria-hidden="true">Output 12</span></button>
+<button type="button" class="port output" style="left:83.516%;top:25.258%" aria-label="Output 13"><span aria-hidden="true">Output 13</span></button>
+<button type="button" class="port output" style="left:86.882%;top:25.258%" aria-label="Output 14"><span aria-hidden="true">Output 14</span></button>
+<button type="button" class="port output" style="left:76.717%;top:31.694%" aria-label="Output 15"><span aria-hidden="true">Output 15</span></button>
+<button type="button" class="port output" style="left:80.082%;top:31.694%" aria-label="Output 16"><span aria-hidden="true">Output 16</span></button>
+<button type="button" class="port output" style="left:83.516%;top:31.694%" aria-label="Output 17"><span aria-hidden="true">Output 17</span></button>
+<button type="button" class="port output" style="left:86.882%;top:31.694%" aria-label="Output 18"><span aria-hidden="true">Output 18</span></button></div>
+<h2>Inputs (82)</h2>
+<table><thead><tr><th>Source index</th><th>Dissector number</th><th>Label</th><th>Section</th><th>Visibility</th><th>Physical location</th></tr></thead>
+<tbody><tr><td>0</td><td>1</td><td>Channel 1 L</td><td>Stereo channel inputs</td><td>visible</td><td>Top input row, channel column 1</td></tr>
+<tr><td>1</td><td>2</td><td>Channel 2 L</td><td>Stereo channel inputs</td><td>visible</td><td>Top input row, channel column 2</td></tr>
+<tr><td>2</td><td>3</td><td>Channel 3 L</td><td>Stereo channel inputs</td><td>visible</td><td>Top input row, channel column 3</td></tr>
+<tr><td>3</td><td>4</td><td>Channel 4 L</td><td>Stereo channel inputs</td><td>visible</td><td>Top input row, channel column 4</td></tr>
+<tr><td>4</td><td>5</td><td>Channel 5 L</td><td>Stereo channel inputs</td><td>visible</td><td>Top input row, channel column 5</td></tr>
+<tr><td>5</td><td>6</td><td>Channel 6 L</td><td>Stereo channel inputs</td><td>visible</td><td>Top input row, channel column 6</td></tr>
+<tr><td>6</td><td>7</td><td>Channel 7 L</td><td>Stereo channel inputs</td><td>visible</td><td>Top input row, channel column 7</td></tr>
+<tr><td>7</td><td>8</td><td>Channel 8 L</td><td>Stereo channel inputs</td><td>visible</td><td>Top input row, channel column 8</td></tr>
+<tr><td>8</td><td>9</td><td>Channel 9 L</td><td>Stereo channel inputs</td><td>visible</td><td>Top input row, channel column 9</td></tr>
+<tr><td>9</td><td>10</td><td>Channel 10 L</td><td>Stereo channel inputs</td><td>visible</td><td>Top input row, channel column 10</td></tr>
+<tr><td>10</td><td>11</td><td>Channel 11 L</td><td>Stereo channel inputs</td><td>visible</td><td>Top input row, channel column 11</td></tr>
+<tr><td>11</td><td>12</td><td>Channel 12 L</td><td>Stereo channel inputs</td><td>visible</td><td>Top input row, channel column 12</td></tr>
+<tr><td>12</td><td>13</td><td>Channel 13 L</td><td>Stereo channel inputs</td><td>visible</td><td>Top input row, channel column 13</td></tr>
+<tr><td>13</td><td>14</td><td>Channel 14 L</td><td>Stereo channel inputs</td><td>visible</td><td>Top input row, channel column 14</td></tr>
+<tr><td>14</td><td>15</td><td>Channel 15 L</td><td>Stereo channel inputs</td><td>visible</td><td>Top input row, channel column 15</td></tr>
+<tr><td>15</td><td>16</td><td>Channel 16 L</td><td>Stereo channel inputs</td><td>visible</td><td>Top input row, channel column 16</td></tr>
+<tr><td>16</td><td>17</td><td>Group 1 L input slot</td><td>Hidden group input slots</td><td>hidden</td><td>Top input row, group column 1</td></tr>
+<tr><td>17</td><td>18</td><td>Group 2 L input slot</td><td>Hidden group input slots</td><td>hidden</td><td>Top input row, group column 2</td></tr>
+<tr><td>18</td><td>19</td><td>Group 3 L input slot</td><td>Hidden group input slots</td><td>hidden</td><td>Top input row, group column 3</td></tr>
+<tr><td>19</td><td>20</td><td>Group 4 L input slot</td><td>Hidden group input slots</td><td>hidden</td><td>Top input row, group column 4</td></tr>
+<tr><td>20</td><td>21</td><td>AUX Return 1 L</td><td>AUX Return stereo inputs</td><td>visible</td><td>Top input row, AUX Return column 1</td></tr>
+<tr><td>21</td><td>22</td><td>AUX Return 2 L</td><td>AUX Return stereo inputs</td><td>visible</td><td>Top input row, AUX Return column 2</td></tr>
+<tr><td>22</td><td>23</td><td>AUX Return 3 L</td><td>AUX Return stereo inputs</td><td>visible</td><td>Top input row, AUX Return column 3</td></tr>
+<tr><td>23</td><td>24</td><td>AUX Return 4 L</td><td>AUX Return stereo inputs</td><td>visible</td><td>Top input row, AUX Return column 4</td></tr>
+<tr><td>24</td><td>25</td><td>Channel 1 R</td><td>Stereo channel inputs</td><td>visible</td><td>Second input row, channel column 1</td></tr>
+<tr><td>25</td><td>26</td><td>Channel 2 R</td><td>Stereo channel inputs</td><td>visible</td><td>Second input row, channel column 2</td></tr>
+<tr><td>26</td><td>27</td><td>Channel 3 R</td><td>Stereo channel inputs</td><td>visible</td><td>Second input row, channel column 3</td></tr>
+<tr><td>27</td><td>28</td><td>Channel 4 R</td><td>Stereo channel inputs</td><td>visible</td><td>Second input row, channel column 4</td></tr>
+<tr><td>28</td><td>29</td><td>Channel 5 R</td><td>Stereo channel inputs</td><td>visible</td><td>Second input row, channel column 5</td></tr>
+<tr><td>29</td><td>30</td><td>Channel 6 R</td><td>Stereo channel inputs</td><td>visible</td><td>Second input row, channel column 6</td></tr>
+<tr><td>30</td><td>31</td><td>Channel 7 R</td><td>Stereo channel inputs</td><td>visible</td><td>Second input row, channel column 7</td></tr>
+<tr><td>31</td><td>32</td><td>Channel 8 R</td><td>Stereo channel inputs</td><td>visible</td><td>Second input row, channel column 8</td></tr>
+<tr><td>32</td><td>33</td><td>Channel 9 R</td><td>Stereo channel inputs</td><td>visible</td><td>Second input row, channel column 9</td></tr>
+<tr><td>33</td><td>34</td><td>Channel 10 R</td><td>Stereo channel inputs</td><td>visible</td><td>Second input row, channel column 10</td></tr>
+<tr><td>34</td><td>35</td><td>Channel 11 R</td><td>Stereo channel inputs</td><td>visible</td><td>Second input row, channel column 11</td></tr>
+<tr><td>35</td><td>36</td><td>Channel 12 R</td><td>Stereo channel inputs</td><td>visible</td><td>Second input row, channel column 12</td></tr>
+<tr><td>36</td><td>37</td><td>Channel 13 R</td><td>Stereo channel inputs</td><td>visible</td><td>Second input row, channel column 13</td></tr>
+<tr><td>37</td><td>38</td><td>Channel 14 R</td><td>Stereo channel inputs</td><td>visible</td><td>Second input row, channel column 14</td></tr>
+<tr><td>38</td><td>39</td><td>Channel 15 R</td><td>Stereo channel inputs</td><td>visible</td><td>Second input row, channel column 15</td></tr>
+<tr><td>39</td><td>40</td><td>Channel 16 R</td><td>Stereo channel inputs</td><td>visible</td><td>Second input row, channel column 16</td></tr>
+<tr><td>40</td><td>41</td><td>Group 1 R input slot</td><td>Hidden group input slots</td><td>hidden</td><td>Second input row, group column 1</td></tr>
+<tr><td>41</td><td>42</td><td>Group 2 R input slot</td><td>Hidden group input slots</td><td>hidden</td><td>Second input row, group column 2</td></tr>
+<tr><td>42</td><td>43</td><td>Group 3 R input slot</td><td>Hidden group input slots</td><td>hidden</td><td>Second input row, group column 3</td></tr>
+<tr><td>43</td><td>44</td><td>Group 4 R input slot</td><td>Hidden group input slots</td><td>hidden</td><td>Second input row, group column 4</td></tr>
+<tr><td>44</td><td>45</td><td>AUX Return 1 R</td><td>AUX Return stereo inputs</td><td>visible</td><td>Second input row, AUX Return column 1</td></tr>
+<tr><td>45</td><td>46</td><td>AUX Return 2 R</td><td>AUX Return stereo inputs</td><td>visible</td><td>Second input row, AUX Return column 2</td></tr>
+<tr><td>46</td><td>47</td><td>AUX Return 3 R</td><td>AUX Return stereo inputs</td><td>visible</td><td>Second input row, AUX Return column 3</td></tr>
+<tr><td>47</td><td>48</td><td>AUX Return 4 R</td><td>AUX Return stereo inputs</td><td>visible</td><td>Second input row, AUX Return column 4</td></tr>
+<tr><td>48</td><td>49</td><td>Channel 1 Level CV</td><td>Level CV</td><td>visible</td><td>Level CV row, channel column 1</td></tr>
+<tr><td>49</td><td>50</td><td>Channel 2 Level CV</td><td>Level CV</td><td>visible</td><td>Level CV row, channel column 2</td></tr>
+<tr><td>50</td><td>51</td><td>Channel 3 Level CV</td><td>Level CV</td><td>visible</td><td>Level CV row, channel column 3</td></tr>
+<tr><td>51</td><td>52</td><td>Channel 4 Level CV</td><td>Level CV</td><td>visible</td><td>Level CV row, channel column 4</td></tr>
+<tr><td>52</td><td>53</td><td>Channel 5 Level CV</td><td>Level CV</td><td>visible</td><td>Level CV row, channel column 5</td></tr>
+<tr><td>53</td><td>54</td><td>Channel 6 Level CV</td><td>Level CV</td><td>visible</td><td>Level CV row, channel column 6</td></tr>
+<tr><td>54</td><td>55</td><td>Channel 7 Level CV</td><td>Level CV</td><td>visible</td><td>Level CV row, channel column 7</td></tr>
+<tr><td>55</td><td>56</td><td>Channel 8 Level CV</td><td>Level CV</td><td>visible</td><td>Level CV row, channel column 8</td></tr>
+<tr><td>56</td><td>57</td><td>Channel 9 Level CV</td><td>Level CV</td><td>visible</td><td>Level CV row, channel column 9</td></tr>
+<tr><td>57</td><td>58</td><td>Channel 10 Level CV</td><td>Level CV</td><td>visible</td><td>Level CV row, channel column 10</td></tr>
+<tr><td>58</td><td>59</td><td>Channel 11 Level CV</td><td>Level CV</td><td>visible</td><td>Level CV row, channel column 11</td></tr>
+<tr><td>59</td><td>60</td><td>Channel 12 Level CV</td><td>Level CV</td><td>visible</td><td>Level CV row, channel column 12</td></tr>
+<tr><td>60</td><td>61</td><td>Channel 13 Level CV</td><td>Level CV</td><td>visible</td><td>Level CV row, channel column 13</td></tr>
+<tr><td>61</td><td>62</td><td>Channel 14 Level CV</td><td>Level CV</td><td>visible</td><td>Level CV row, channel column 14</td></tr>
+<tr><td>62</td><td>63</td><td>Channel 15 Level CV</td><td>Level CV</td><td>visible</td><td>Level CV row, channel column 15</td></tr>
+<tr><td>63</td><td>64</td><td>Channel 16 Level CV</td><td>Level CV</td><td>visible</td><td>Level CV row, channel column 16</td></tr>
+<tr><td>64</td><td>65</td><td>Channel 1 Pan CV</td><td>Pan CV</td><td>visible</td><td>Pan CV row, channel column 1</td></tr>
+<tr><td>65</td><td>66</td><td>Channel 2 Pan CV</td><td>Pan CV</td><td>visible</td><td>Pan CV row, channel column 2</td></tr>
+<tr><td>66</td><td>67</td><td>Channel 3 Pan CV</td><td>Pan CV</td><td>visible</td><td>Pan CV row, channel column 3</td></tr>
+<tr><td>67</td><td>68</td><td>Channel 4 Pan CV</td><td>Pan CV</td><td>visible</td><td>Pan CV row, channel column 4</td></tr>
+<tr><td>68</td><td>69</td><td>Channel 5 Pan CV</td><td>Pan CV</td><td>visible</td><td>Pan CV row, channel column 5</td></tr>
+<tr><td>69</td><td>70</td><td>Channel 6 Pan CV</td><td>Pan CV</td><td>visible</td><td>Pan CV row, channel column 6</td></tr>
+<tr><td>70</td><td>71</td><td>Channel 7 Pan CV</td><td>Pan CV</td><td>visible</td><td>Pan CV row, channel column 7</td></tr>
+<tr><td>71</td><td>72</td><td>Channel 8 Pan CV</td><td>Pan CV</td><td>visible</td><td>Pan CV row, channel column 8</td></tr>
+<tr><td>72</td><td>73</td><td>Channel 9 Pan CV</td><td>Pan CV</td><td>visible</td><td>Pan CV row, channel column 9</td></tr>
+<tr><td>73</td><td>74</td><td>Channel 10 Pan CV</td><td>Pan CV</td><td>visible</td><td>Pan CV row, channel column 10</td></tr>
+<tr><td>74</td><td>75</td><td>Channel 11 Pan CV</td><td>Pan CV</td><td>visible</td><td>Pan CV row, channel column 11</td></tr>
+<tr><td>75</td><td>76</td><td>Channel 12 Pan CV</td><td>Pan CV</td><td>visible</td><td>Pan CV row, channel column 12</td></tr>
+<tr><td>76</td><td>77</td><td>Channel 13 Pan CV</td><td>Pan CV</td><td>visible</td><td>Pan CV row, channel column 13</td></tr>
+<tr><td>77</td><td>78</td><td>Channel 14 Pan CV</td><td>Pan CV</td><td>visible</td><td>Pan CV row, channel column 14</td></tr>
+<tr><td>78</td><td>79</td><td>Channel 15 Pan CV</td><td>Pan CV</td><td>visible</td><td>Pan CV row, channel column 15</td></tr>
+<tr><td>79</td><td>80</td><td>Channel 16 Pan CV</td><td>Pan CV</td><td>visible</td><td>Pan CV row, channel column 16</td></tr>
+<tr><td>80</td><td>81</td><td>Group XFade X</td><td>Group XFade</td><td>visible</td><td>Right side, upper XFade jack</td></tr>
+<tr><td>81</td><td>82</td><td>Group XFade Y</td><td>Group XFade</td><td>visible</td><td>Right side, lower XFade jack</td></tr></tbody></table>
+<h2>Outputs (18)</h2>
+<table><thead><tr><th>Source index</th><th>Dissector number</th><th>Label</th><th>Section</th><th>Visibility</th><th>Physical location</th></tr></thead>
+<tbody><tr><td>0</td><td>1</td><td>Main Audio Out L</td><td>Main outputs</td><td>visible</td><td>Bottom-right corner, upper audio output</td></tr>
+<tr><td>1</td><td>2</td><td>Main Audio Out R</td><td>Main outputs</td><td>visible</td><td>Bottom-right corner, lower audio output</td></tr>
+<tr><td>2</td><td>3</td><td>Group 1 L</td><td>Group outputs</td><td>visible</td><td>Group strip 1, upper Group Out jack</td></tr>
+<tr><td>3</td><td>4</td><td>Group 2 L</td><td>Group outputs</td><td>visible</td><td>Group strip 2, upper Group Out jack</td></tr>
+<tr><td>4</td><td>5</td><td>Group 3 L</td><td>Group outputs</td><td>visible</td><td>Group strip 3, upper Group Out jack</td></tr>
+<tr><td>5</td><td>6</td><td>Group 4 L</td><td>Group outputs</td><td>visible</td><td>Group strip 4, upper Group Out jack</td></tr>
+<tr><td>6</td><td>7</td><td>Group 1 R</td><td>Group outputs</td><td>visible</td><td>Group strip 1, lower Group Out jack</td></tr>
+<tr><td>7</td><td>8</td><td>Group 2 R</td><td>Group outputs</td><td>visible</td><td>Group strip 2, lower Group Out jack</td></tr>
+<tr><td>8</td><td>9</td><td>Group 3 R</td><td>Group outputs</td><td>visible</td><td>Group strip 3, lower Group Out jack</td></tr>
+<tr><td>9</td><td>10</td><td>Group 4 R</td><td>Group outputs</td><td>visible</td><td>Group strip 4, lower Group Out jack</td></tr>
+<tr><td>10</td><td>11</td><td>AUX 1 L send</td><td>AUX send outputs</td><td>visible</td><td>AUX strip 1, upper AUX SEND output</td></tr>
+<tr><td>11</td><td>12</td><td>AUX 2 L send</td><td>AUX send outputs</td><td>visible</td><td>AUX strip 2, upper AUX SEND output</td></tr>
+<tr><td>12</td><td>13</td><td>AUX 3 L send</td><td>AUX send outputs</td><td>visible</td><td>AUX strip 3, upper AUX SEND output</td></tr>
+<tr><td>13</td><td>14</td><td>AUX 4 L send</td><td>AUX send outputs</td><td>visible</td><td>AUX strip 4, upper AUX SEND output</td></tr>
+<tr><td>14</td><td>15</td><td>AUX 1 R send</td><td>AUX send outputs</td><td>visible</td><td>AUX strip 1, lower AUX SEND output</td></tr>
+<tr><td>15</td><td>16</td><td>AUX 2 R send</td><td>AUX send outputs</td><td>visible</td><td>AUX strip 2, lower AUX SEND output</td></tr>
+<tr><td>16</td><td>17</td><td>AUX 3 R send</td><td>AUX send outputs</td><td>visible</td><td>AUX strip 3, lower AUX SEND output</td></tr>
+<tr><td>17</td><td>18</td><td>AUX 4 R send</td><td>AUX send outputs</td><td>visible</td><td>AUX strip 4, lower AUX SEND output</td></tr></tbody></table>
+<h2>Functional notes</h2>
+<ul>
+<li><strong>source-confirmed:</strong> The four Group L and four Group R input ports are instantiated but their panel widgets are explicitly hidden.</li><li><strong>source-confirmed:</strong> The 16 main stereo channels use Level CV and Pan CV inputs. Group and AUX channel sections do not use those CV input arrays.</li><li><strong>source-confirmed:</strong> The Group L/R outputs are generated from the group buses. The panel labels them Group Out, pre effect.</li><li><strong>source-confirmed:</strong> The AUX L/R outputs are generated from summed AUX sends. Their level controls are the four PARAM_AUXLVL controls.</li><li><strong>source-confirmed:</strong> AUX Return channels are processed as the final four mixer channels. Their signals are excluded from being sent back into the AUX send buses by the section != SAUX condition.</li><li><strong>panel-observation:</strong> The four AUX Return input pairs and four AUX send output pairs share the four rightmost colored panel columns. Physical proximity does not mean the AUX Return signals feed the AUX send outputs.</li><li><strong>not-inferred:</strong> No claim is made about the developer&#x27;s design rationale for the physical placement of AUX sockets.</li>
+</ul>
+<h2>Source provenance</h2>
+<p>Repository: <a href="https://github.com/CardinalModules/mscHack">https://github.com/CardinalModules/mscHack</a><br>
+Pinned commit: <code>e5c6048071b9e1fc34b4a97072f1966b88235455</code></p>
+<ul>
+<li><a href='https://github.com/CardinalModules/mscHack/blob/e5c6048071b9e1fc34b4a97072f1966b88235455/src/Mixer_16_4_4.cpp'>Mixer_16_4_4.cpp</a></li><li><a href='https://github.com/CardinalModules/mscHack/blob/e5c6048071b9e1fc34b4a97072f1966b88235455/src/Mixer_x_x_x.hpp'>Mixer_x_x_x.hpp</a></li>
+</ul>
+</main></body></html>

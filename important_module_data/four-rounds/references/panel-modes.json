@@ -1,0 +1,33 @@
+{
+  "module": {
+    "display_name": "4Rounds",
+    "model": "FourRounds",
+    "cardinal_version": "26.02"
+  },
+  "references": [
+    {
+      "mode": "CV / Audio",
+      "image": "fourrounds-panel-cardinal-26.02.png",
+      "led_appearance": "Green",
+      "evidence": "User-supplied screenshot, confirmed as Cardinal 26.02"
+    },
+    {
+      "mode": "Quantum",
+      "image": "fourrounds-panel-quantum-mode-cardinal-26.02.png",
+      "led_appearance": "White",
+      "evidence": "User-supplied screenshot, confirmed as Cardinal 26.02",
+      "benchmark_usage": "Module Mode (Quantum) that was used in cb-001"
+    },
+    {
+      "mode": "Sample and Hold",
+      "image": "fourrounds-panel-sample-and-hold-mode-cardinal-26.02.png",
+      "led_appearance": "Green; visually matches CV / Audio",
+      "evidence": "Separate user-supplied screenshot, confirmed as Cardinal 26.02"
+    }
+  ],
+  "interpretation_notes": [
+    "Images are visual references, not port identity records.",
+    "Screenshots may vary in pixel dimensions, scale, or capture size without changing the canonical port map.",
+    "The appearance of the LEDs and their color distinguishes the documented operating modes (Default, Quantum, and Sample & Hold); it does not redefine source port indices or labels."
+  ]
+}

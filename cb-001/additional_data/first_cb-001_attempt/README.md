@@ -1,0 +1,5 @@
+# Notes Regarding The First Benchmark Attempt With Cardinal Benchmark-001 (cb-001):
+
+When trying to do this benchmark for the first time, I initially screwed up the first prompt, but did not realize it until writing the evaluations for Turn 3. Originally, for Turn 1, I had the models count the number of connections that each module has. After that, Turn 2 and Turn 3 were the same as they are in the 'official' benchmark. However, when I was writing the evaluations for the 2nd turns, I realized that turn 1 did not give me a baseline for which to judge the remaining turns against, but decided to continue . Because of this, I had to re-start the benchmark, and scrap all results from the first attempt. 
+
+As I want to be fully transparent with this repository, I'm including the first attempt data as it was the moment when I realized I needed to re-run everything. These first attempt results have no impact on my 2nd attempt, and are not to be considered valid, as I did not complete the evaluations and did not run a correct first prompt. But they are kind of interesting supplemental material if anyone feels so inclined to dive into them. 
