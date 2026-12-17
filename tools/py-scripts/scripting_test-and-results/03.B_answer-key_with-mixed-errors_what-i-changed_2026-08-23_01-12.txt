@@ -1,0 +1,74 @@
+removed
+
+  {
+    "CableID": "C010.3",
+    "Color": "Pink",
+    "SourceModule": "4Rounds #1",
+    "SourceJack": "Round Four Output 1",
+    "DestinationModule": "4Rounds #1",
+    "DestinationJack": "Round One Input 7",
+    "SignalDomain": "Clock"
+  },
+
+
+added
+
+  {
+    "CableID": "C029.4",
+    "Color": "Teal",
+    "SourceModule": "Phasor Generator",
+    "SourceJack": "Jitter Output",
+    "DestinationModule": "Dexter",
+    "DestinationJack": "Operator 3 Shape CV 2 Input",
+    "SignalDomain": "Modulation CV"
+  },
+
+
+changed
+
+  {
+    "CableID": "C037.2",
+    "Color": "Purple",
+    "SourceModule": "Phasor -> LFO",
+    "SourceJack": "Tri Output #1",
+    "DestinationModule": "Phasor -> LFO",
+    "DestinationJack": " Skew CV Input",
+    "SignalDomain": "Modulation CV"
+  },
+
+to 
+
+  {
+    "CableID": "C037.2",
+    "Color": "Purple",
+    "SourceModule": "Phasor -> LFO",
+    "SourceJack": "Tri Output #1",
+    "DestinationModule": "Phasor -> LFO",
+    "DestinationJack": " Skew CV Input",
+    "SignalDomain": "CV Generation"
+  },
+
+
+changed
+
+  {
+    "CableID": "C021",
+    "Color": "Amber",
+    "SourceModule": "4Rounds #2",
+    "SourceJack": "Round Four Output 2",
+    "DestinationModule": "4Rounds #2",
+    "DestinationJack": "First Round Input 4",
+    "SignalDomain": "Trigger"
+  },
+
+to 
+
+  {
+    "CableID": "C021",
+    "Color": "Orange",
+    "SourceModule": "4Rounds #2",
+    "SourceJack": "Round Four Output 2",
+    "DestinationModule": "4Rounds #2",
+    "DestinationJack": "First Round Input 4",
+    "SignalDomain": "Trigger"
+  },

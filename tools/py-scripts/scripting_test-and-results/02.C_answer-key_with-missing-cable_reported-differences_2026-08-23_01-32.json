@@ -1,0 +1,15 @@
+{
+    "added": {},
+    "removed": {
+        "C040.3": {
+            "CableID": "C040.3",
+            "Color": "Green",
+            "SourceModule": "Dexter",
+            "SourceJack": "OP 2 Output",
+            "DestinationModule": "mscHack 16 Channel Mixer",
+            "DestinationJack": "#4 Input",
+            "SignalDomain": "Audio"
+        }
+    },
+    "changed": {}
+}
